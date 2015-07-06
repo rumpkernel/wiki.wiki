@@ -2,6 +2,7 @@
 
 Detailed tutorials aimed at starting from zero and working towards mastering a subject:
 
+- [[Building Rumprun Unikernels|Tutorial:-Building-Rumprun-Unikernels]]
 - [[Getting Started|Tutorial:-Getting-Started]]
 - [[Kernel development|Tutorial:-Kernel-development]]
 - [[Serve a static website as a Unikernel|Tutorial:-Serve-a-static-website-as-a-Unikernel]]
