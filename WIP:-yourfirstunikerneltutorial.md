@@ -248,6 +248,9 @@ $ cat > Makefile.am << EOF
 bin_PROGRAMS= helloer
 helloer_SOURCES= helloer.c
 EOF
+```
+
+```
 $ autoreconf -i
 ```
 
