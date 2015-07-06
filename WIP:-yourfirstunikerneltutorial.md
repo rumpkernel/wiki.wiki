@@ -1,12 +1,17 @@
 The [[rumprun unikernel|Repo:-Rumprun]] enables running POSIX applications
 as unikernels on top of embedded systems and cloud hypervisors such as
-Xen and KVM.  This tutorial will go over the very basics of building and
-launching rumprun unikernels.  Even though the main purpose of rumprun
-is to support existing, unmodified applications, we will used a "hello
-world" class hand-crafted application here.  The skills you learn will
-be applicable to building real-world programs as rumprun unikernels.
-We will use commands which produce binaries for QEMU/KVM, but will out the
-necessary replacements if you want to follow the tutorial on Xen instead.
+Xen and KVM.  This tutorial will go over the nuts and bolts of building
+and rumprun unikernels.  The target audience is people wanting to create
+packages on top of rumprun.  It is not necessary to study this tutorial if
+you want to run existing packages for rumprun, though doing so will give
+deep knowledge which may help in potential troubleshooting situations.
+
+While the main purpose of rumprun is to support existing, unmodified
+applications, we will used a "hello world" class hand-crafted application
+here for simplicity reasons.  The skills you learn will be applicable
+to building real-world programs as rumprun unikernels.  We will use
+commands which produce binaries for QEMU/KVM, but will out the necessary
+replacements if you want to follow the tutorial on Xen instead.
 
 
 
@@ -14,29 +19,38 @@ Getting Started
 ===============
 
 The first thing to note is that rumprun unikernels are always
-cross-compiled.  In practice, it means that the compiler will never
-run on the rumprun unikernel.  In case a software package supports
-cross-compiling, odds are that you can just compile it.
+cross-compiled.  In practical terms, that statement means that the
+compiler will never run on a rumprun unikernel.  Instead, the compiler
+always runs on a build host (e.g. a regular Linux/BSD system).  In case
+a software package supports cross-compiling, odds are that you can
+just compile it as a rumprun unikernel.  If the software package uses a
+custom build system which does not support cross-compilation, you will
+first have to add cross-compile support to the build system in question.
+Since we are optimistic, and since modifying an arbitrary build system
+to support cross-compilation is beyond the scope of this tutorial,
+we assume cross-compilable software.
 
 Before we get to building application software, we need to build the
-rumprun framework itself.  The first thing to know is that we do not ship
-our own compiler.  Instead, we try to make use of whatever compiler you
-specify.  The specified compiler determines the machine architecture
-which the produced rumprun unikernels are capable of running on.
-By default, you host compiler will be used, so if you are on x86 and
-want the unikernel to run on x86, you don't need to specify anything.
+rumprun framework itself.  The first thing to know is that we do not
+ship our own compiler with rumprun.  Instead, we try to make use of
+whatever compiler you specify.  The specified compiler determines the
+machine architecture which the produced rumprun unikernels are capable
+of running on.  By default, you host compiler will be used, so if you
+are on x86 and want the unikernel to run on x86, you don't need to
+specify anything.
 
 The second thing to know is that you specify the platform you want the
 unikernels to run on at this stage.  As a rule of thumb, use `xen` if
 you want to run on Xen, and `hw` if you want to run on anything else,
 including bare metal and KVM.
 
-Putting those two bits of information together, let's run the rumprun
-framework build script.  We specify `CC` explicitly just to show how it
-can be set.  NOTE: if you are on OS X, you need to obtain an ELF cross
+Putting those two bits of information together, let's fetch the rumprun
+repo and run the build script.  We specify `CC` explicitly just to show
+how it can be set.  (NOTE: if are not on OS X, you can skip the rest of
+this paragraph.  If you are on OS X, you need to obtain an ELF cross
 compiler which you specify to the process.  The host compiler is not
-usable because it generates the wrong object format (Mach-O instead
-of ELF).
+usable because it generates the Mach-O object format instead of ELF.
+TODO: insert simplest way to install an ELF compiler on OS X.)
 
 ```
 $ git clone http://repo.rumpkernel.org/rumprun
@@ -53,7 +67,7 @@ $ CC=cc ./build-rr.sh hw
 Make note of the toolchain tuple (`x86_64-rumprun-netbsd`) and compiler
 (`x86_64-rumprun-netbsd-gcc`) names.  They may be different on your
 system.  Before we proceed to the next stage, let's put the toolchain
-into our path:
+into our path so that we can execute the compiler later:
 
 ```
 $ export PATH="${PATH}:$(pwd)/app-tools"
@@ -92,8 +106,8 @@ software would not run.  So, let's try to run the above code _on the
 host_.  Checking that stuff runs on the host is not required when
 building rumprun unikernel -- sometimes the host may not even support
 the same features as rumprun -- but it's nevertheless a good way to get
-an idea of what should happen.  Therefore, we use it as an educational
-tool.
+an idea of what should happen.  Therefore, we use run-on-the-host as an
+educational tool:
 
 ```
 $ cc -o helloer helloer.c
@@ -103,10 +117,10 @@ much better!
 $
 ```
 
-Ok, seemed to work.  Let's try the same for rumprun.  We need to use the
-cross-compiler wrapper produced by the `build-rr.sh` script.  Good for us,
-we remembered to make note of the wrapper name.  Use whatever build-rr
-printed for you.
+Ok, seemed to work.  Let's try the same for rumprun.  We need to
+use the cross-compiler wrapper produced by the `build-rr.sh` script.
+Good for us, we remembered to make note of the wrapper name earlier.
+Use below whatever build-rr printed for you.
 
 ```
 $ x86_64-rumprun-netbsd-gcc -o helloer-rumprun helloer.c
@@ -141,19 +155,21 @@ baking step?  Consider the regular operating system case.  Your kernel
 is implicitly present on the system where you run the application.
 With rumprun there is no implicit kernel since everything is a single
 package running on top of a hypervisor or bare metal.  Therefore, we
-must explicitly specify the bits which would normally be specified by
+must explicitly specify the bits which would normally be determined by
 booting a system with a given kernel.  This specifying is done using
 the `rumpbake` command.  There are a number of reasons why `rumpbake`
-is a separate command instead of being part of the compiler, but those
-reasons are beyond the scope of this tutorial.
+is a separate command instead of being part of the compiler, but we
+will not go into those in this tutorial.
 
 To use rumpbake, we need to specify the kernel bits we want, the output
 binary and the input binary.  The kernel bits are a set of rump kernel
 components, and the "correct" set depends on what precisely you want to
-do with your application.  For example, if you're running a web server,
-you most likely do not need audio drivers.  If you don't want to think
-too hard, there is a "generic" configuration which includes more or less
-everything.  We'll simply use that:
+do with your application and where you want to run it.  For example, if
+you're running a web server, you most likely do not need audio drivers.
+If you don't want to think too hard, there is a "generic" configuration
+which includes more or less everything.  There is also a "virtio"
+configuration which is more appropriate for cloud deployment, but lacks
+some components such as audio.  We will simply use "generic" here:
 
 ```
 $ rumpbake hw_generic helloer-rumprun.bin helloer-rumprun
@@ -182,19 +198,28 @@ The rumprun tool provides a large number of options.  Going over them
 is beyond the scope of this tutorial, but please try `rumprun -h` to
 see the usage.
 
+TIP: if you want to see what `rumprun` actually does, run it with the
+`-D` parameter, e.g.
+
+```
+$ rumprun -D qemu -i helloer-rumprun.bin 
+```
+
 
 More realistic builds
 =====================
 
-Of course, you will not be manually building large projects manually with
-`cc`.  For the remainder of this tutorial, we'll add GNU autotools support
-to our example program and show how to build it.  This section assumes
-you have the relevant GNU autotools installed of your host (autoconf,
-automake, etc.)
+Of course, it is not a realistic assumption that you will be building
+large projects manually with `cc`.  For the remainder of this tutorial,
+we'll add GNU autotools support to our example program and show how
+to build it.  This section assumes you have the relevant GNU autotools
+installed of your host (autoconf, automake, etc.)
 
 Other cross-compile compatible build frameworks will work roughly the
 same way, usually by setting the toolchain in the environment.  However,
-covering those is out of the scope of this tutorial.
+covering those is out of the scope of this tutorial.  Look at the
+[rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
+repo for hints and clues on how to handle other build systems.
 
 ```
 $ cat > configure.ac << EOF
@@ -216,6 +241,9 @@ AC_PROG_CC_C_O
 AC_CONFIG_FILES([Makefile])
 AC_OUTPUT
 EOF
+```
+
+```
 $ cat > Makefile.am << EOF
 bin_PROGRAMS= helloer
 helloer_SOURCES= helloer.c
@@ -237,9 +265,9 @@ $ ./helloer
 
 Seems to work.  Let's clean the result, and cross-compile it for rumprun.
 Assuming your tools are in the path, the only thing that you need to
-specify to a GNU configure script is the correct `--host` parameter,
-and everything else will work like magic.  The correct value, as you
-remember, was printed by `build-rr`:
+specify to a GNU configure script is the correct `--host` parameter, and
+everything else should, barring some potential intricacies, just work.
+The correct value for `--host`, as you recall, was printed by `build-rr`:
 
 ```
 $ make distclean
