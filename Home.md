@@ -5,4 +5,4 @@ hyperlinks to key pages on this wiki.
 
 You can reach all the pages on this wiki from the navigation bar on the right.
 
-Editing this wiki is open to everyone.  Please check out the [wiki guidelines](http://repo.rumpkernel.org/wiki) before editing.
+Editing this wiki is open to everyone.  Please check out the [wiki guidelines](http://repo.rumpkernel.org/wiki) before editing.  If you have questions about the wiki, please contact [[the community|Info:-Community]].
