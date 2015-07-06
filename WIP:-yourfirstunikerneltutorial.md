@@ -288,5 +288,5 @@ Homework
 ========
 
 Please try the above techniques for building some of your favorite
-software as rumprun unikernels, and report success to failure
+software as rumprun unikernels, and report success or failure
 to the [[rumpkernel community|Info:-Community]].
