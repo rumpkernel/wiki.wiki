@@ -20,7 +20,9 @@ What we will be covering
 1. Building the Rumprun Platform
 2. Building applications
 3. Running applications
-4. Build frameworks
+4. Build frameworks  
+  4.1. GNU autotools  
+  4.2. CMake  
 
 
 If something does not work, and you cannot figure out how to move forward,
@@ -339,7 +341,7 @@ $ rumpbake hw_generic helloer.bin helloer
 $ rumprun qemu -i helloer.bin
 ```
 
-If your rumprun platform is fixed then you can bake as part of the build by passing in the platform. Then the CMakeLists.txt would read something like this:
+If your rumprun platform is fixed then you can bake as part of the build by passing in the platform. Change CMakeLists.txt to read like this:
 
 ```
 cmake_minimum_required(VERSION 2.8)
@@ -355,7 +357,7 @@ if (RUMPRUN_PLATFORM)
 endif()
 ```
 
-On the host, build it as before. For rumprun, we need to pass RUMPRUN_PLATFORM set to one of the targets supported by rumpbake (`rumpbake list` should give a list of supported targets for baking):
+On the host, you can build and run as before. For rumprun cross-compilation, we need to pass RUMPRUN_PLATFORM set to one of the targets supported by rumpbake (`rumpbake list` should give a list of supported targets for baking):
 
 ```
 $ mkdir rumprun_bld
