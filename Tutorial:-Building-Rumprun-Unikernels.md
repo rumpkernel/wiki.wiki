@@ -219,9 +219,11 @@ TIP: if you want to see what `rumprun` actually does, run it with the
 $ rumprun -D qemu -i helloer-rumprun.bin 
 ```
 
+4. Build Frameworks
+===================
 
-4. GNU autotools
-================
+4.1 GNU autotools
+-----------------
 
 We'll add GNU autotools support to our example program and show how
 to build it.  This section assumes you have the relevant GNU autotools
@@ -293,9 +295,51 @@ $ rumpbake hw_generic helloer-autoconf.bin helloer
 $ rumprun qemu -i helloer-autoconf.bin
 ```
 
+4.2 CMake
+---------
 
-Other build frameworks
-======================
+We'll add CMake support to our example program and show how
+to build with it.  This section assumes you have a recent version
+of `cmake` installed on your host.
+
+```
+$ cat > CMakeLists.txt << EOF
+cmake_minimum_required(VERSION 2.8)
+project(helloer)
+add_executable(helloer helloer.c)
+EOF
+```
+
+Like before, let's test it on the host first:
+
+```
+$ mkdir host_bld
+$ cd host_bld
+$ cmake -G "Unix Makefiles" ..
+$ make
+$ ./helloer
+[...]
+```
+
+Seems to work. We can now cross-compile it for rumprun. Assuming the app-tools are in PATH, the only thing you need to specifiy to cmake is the toolchain file which is done through the CMAKE_TOOLCHAIN_FILE define. Like so:
+
+```
+$ cd ..
+$ mkdir rumprun_bld
+$ cd rumprun_bld
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/app-tools/x86_64-rumprun-netbsd-toolchain.cmake ..
+$ make
+```
+
+Now, bake and run:
+
+```
+$ rumpbake hw_generic helloer.bin helloer
+$ rumprun qemu -i helloer.bin
+```
+
+Others
+------
 
 Other cross-compile compatible build frameworks will
 work roughly the same way as the ones we covered, usually
