@@ -14,9 +14,20 @@ commands which produce binaries for QEMU/KVM, but will out the necessary
 replacements if you want to follow the tutorial on Xen instead.
 
 
+What we will be covering
+========================
 
-Getting Started
-===============
+1. Building the Rumprun Platform
+2. Building applications
+3. Running applications
+4. GNU autotools
+
+If something does not work, and you cannot figure out how to move forward,
+please contact [[the community|Info:-Community]] for assistance.
+
+
+1. Building the Rumprun Platform
+================================
 
 The first thing to note is that rumprun unikernels are always
 cross-compiled.  In practical terms, that statement means that the
@@ -74,8 +85,8 @@ $ export PATH="${PATH}:$(pwd)/app-tools"
 ```
 
 
-Building applications
-=====================
+2. Building applications
+========================
 
 So we have the platform built.  How does that translate into a running
 program?  Usually, you have to build and link the application.  That's
@@ -178,8 +189,8 @@ $ rumpbake hw_generic helloer-rumprun.bin helloer-rumprun
 That's it.  We can now run the binary.
 
 
-Running applications
-====================
+3. Running applications
+=======================
 
 As mentioned earlier, we provide the `rumprun` tool for running rumprun
 unikernels.  Let's try the same snippet as earlier, which one exception:
@@ -206,8 +217,8 @@ $ rumprun -D qemu -i helloer-rumprun.bin
 ```
 
 
-More realistic builds
-=====================
+4. GNU autotools
+================
 
 Of course, it is not a realistic assumption that you will be building
 large projects manually with `cc`.  For the remainder of this tutorial,
