@@ -92,6 +92,9 @@ So we have the platform built.  How does that translate into a running
 program?  Usually, you have to build and link the application.  That's
 precisely what you need to do here too.  Let's go into a test directory
 and try to cross-compile a simple application as a rumprun unikernel.
+Of course, it is not a realistic assumption that you will be building
+large projects manually with `cc`.  Later in this tutorial we will cover
+build frameworks, but for now it's the sheer, raging basics.
 
 ```
 $ mkdir -p test
@@ -220,17 +223,9 @@ $ rumprun -D qemu -i helloer-rumprun.bin
 4. GNU autotools
 ================
 
-Of course, it is not a realistic assumption that you will be building
-large projects manually with `cc`.  For the remainder of this tutorial,
-we'll add GNU autotools support to our example program and show how
+We'll add GNU autotools support to our example program and show how
 to build it.  This section assumes you have the relevant GNU autotools
 installed of your host (autoconf, automake, etc.)
-
-Other cross-compile compatible build frameworks will work roughly the
-same way, usually by setting the toolchain in the environment.  However,
-covering those is out of the scope of this tutorial.  Look at the
-[rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
-repo for hints and clues on how to handle other build systems.
 
 ```
 $ cat > configure.ac << EOF
@@ -297,6 +292,18 @@ Now all that is left is baking and running:
 $ rumpbake hw_generic helloer-autoconf.bin helloer
 $ rumprun qemu -i helloer-autoconf.bin
 ```
+
+
+Other build frameworks
+======================
+
+Other cross-compile compatible build frameworks will
+work roughly the same way as the ones we covered, usually
+by setting the toolchain in the environment.  Look at the
+[rumprun-packages](http://repo.rumpkernel.org/rumprun-packages) repo
+for hints and clues on how to handle other build systems.  Also, you
+are invited to add coverage to this tutorial.
+
 
 Homework
 ========
