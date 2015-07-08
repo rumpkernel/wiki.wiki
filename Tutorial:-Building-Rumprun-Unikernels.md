@@ -339,6 +339,51 @@ $ rumpbake hw_generic helloer.bin helloer
 $ rumprun qemu -i helloer.bin
 ```
 
+If your rumprun platform is fixed then you can bake as part of the build by passing in the platform. Then the CMakeLists.txt would read something like this:
+
+```
+cmake_minimum_required(VERSION 2.8)
+project(helloer)
+set(PROG helloer)
+add_executable(${PROG} ${PROG}.c)
+if (RUMPRUN_PLATFORM)
+    add_custom_command(TARGET ${PROG}
+                POST_BUILD
+                COMMAND rumpbake ${RUMPRUN_PLATFORM} ${PROG}.bin ${PROG}
+                WORKING_DIRECTORY ${CMAKE_BINARY_DIR}
+                COMMENT "baking ${PROG}.bin for ${RUMPRUN_PLATFORM}")
+endif()
+```
+
+On the host, build it as before. For rumprun, we need to pass RUMPRUN_PLATFORM set to one of the targets supported by rumpbake (`rumpbake list` should give a list of supported targets for baking):
+
+```
+$ mkdir rumprun_bld
+$ cd rumprun_bld
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/app-tools/x86_64-rumprun-netbsd-toolchain.cmake -DRUMPRUN_PLATFORM=hw_generic ..
+$ make
+```
+
+and you should see output like:
+
+```
+Scanning dependencies of target helloer
+[100%] Building C object CMakeFiles/helloer.dir/helloer.c.obj
+Linking C executable helloer
+baking helloer.bin for hw_generic
+
+!!!
+!!! NOTE: rumpbake is experimental. syntax may change in the future
+!!!
+
+[100%] Built target helloer
+```
+
+Run it as before:
+```
+$ rumprun qemu -i helloer.bin
+```
+
 Others
 ------
 
