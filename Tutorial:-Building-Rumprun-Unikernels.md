@@ -20,7 +20,8 @@ What we will be covering
 1. Building the Rumprun Platform
 2. Building applications
 3. Running applications
-4. GNU autotools
+4. Build frameworks
+
 
 If something does not work, and you cannot figure out how to move forward,
 please contact [[the community|Info:-Community]] for assistance.
