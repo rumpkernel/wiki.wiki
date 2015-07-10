@@ -1,7 +1,7 @@
 Project News (limited to 8 items):
 
 __July, 2015__:
-Packages repository for [rumprun](http://repo.rumpkernel.org/rumprun) create: [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
+Packages repository for [rumprun](http://repo.rumpkernel.org/rumprun) created: [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
 
 __April, 2015__:
 rump kernels included in a linux.com article series on unikernels ([part 1](http://www.linux.com/news/enterprise/cloud-computing/819993-7-unikernel-projects-to-take-on-docker-in-2015), [part 2](http://www.linux.com/news/enterprise/cloud-computing/820669-why-unikernels-improve-internet-security), [part 3](http://www.linux.com/news/enterprise/cloud-computing/821243-unikernel-use-cases-containers))
