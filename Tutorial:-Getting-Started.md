@@ -197,17 +197,10 @@ if you need more information about the `-d` parameter.
 Building your own applications
 ------------------------------
 
-So you can run rump kernels with various component configurations
-and change their configurations using various applications we
-provided.  The next thing you are probably thinking about is
-bundling your own applications instead of the ones we provide.
-Short answer: it's possible (obviously, see above), but we're still
-working on how to make it "consumer grade".  Some experiments
-are currently done on the [[hardware and Xen platforms|Repo:-rumprun]],
-where it is possible to build rumprun unikernels using wrappers to
-the `configure` and `make` build tools.  See the [[rumprun|Repo:-rumprun]]
-wiki page for current information on the subject.
+This process is detailed in other Tutorials:
 
+* [[Tutorial: Building Rumprun Unikernels]]
+* [[Tutorial: Serve a static website as a Unikernel]]
 
 Homework
 --------
