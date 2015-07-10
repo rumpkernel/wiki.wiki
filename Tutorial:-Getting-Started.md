@@ -1,5 +1,7 @@
 This tutorial is meant as an up-to-date guide for people coming across rump kernels for the first time, and wanting to understand them and/or to use them.  There are two parts.  First we list a few items of suggested reading.  The second, and bulk, part of this tutorial is about playing around with the code.  People interested only in playing around with the code can [[skip the reading|Tutorial:-Getting-Started#hands-on]].
 
+Notably, this tutorial will only cover basic rump kernel matters.  If you are interested in the [[rumprun unikernel|Repo:-rumprun]], it is not absolutely necessary to follow this tutorial (although you will gain a lot of applicable knowledge).  If you want to skip straight to rumprun, see the links at the bottom of this tutorial. 
+
 If you find this tutorial lacking in any way, please suggest improvements on the rump kernel mailing list (see the [[Community|Info:-Community]] page for more info on the list).
 
 Reading
@@ -194,16 +196,16 @@ rump kernel namespace.  Check out the
 [rump server manpage](http://man.netbsd.org/cgi-bin/man-cgi?rump_server++NetBSD-current)
 if you need more information about the `-d` parameter.
 
-Building your own applications
-------------------------------
+Building applications for the rumprun unikernel
+===============================================
 
-This process is detailed in other Tutorials:
+The process of building applications for rumprun is detailed in other Tutorials:
 
 * [[Tutorial: Building Rumprun Unikernels]]
 * [[Tutorial: Serve a static website as a Unikernel]]
 
 Homework
---------
+========
 
 Try out at least some of the commands listed by `rumpctrl_listcmds`.  Some of them require rather specially configured rump kernels (e.g. `wpa_supplicant`), and those are out of the scope of this tutorial.  However, you should for example be able to configure a rump server up to a point where `ping 127.0.0.1` works.
 
