@@ -6,7 +6,7 @@ the build infra offers only a handful of drivers.
 Supported platforms
 -------------------
 
-* Linux (via uio_pci_generic).  PCI I/O space is not yet supported, so only devices with memory space registers will work.  Also, devices with only MSI/MSI-X interrupts are not supported (limitation of uio_pci_generic).
+* Linux (via uio_pci_generic).  Devices with only MSI/MSI-X interrupts are not supported (limitation of uio_pci_generic).
 
 Building
 --------
