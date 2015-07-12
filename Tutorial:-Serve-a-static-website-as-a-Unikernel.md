@@ -31,7 +31,7 @@ There are two options we can pick to build the toolchain for, either "hw" (hardw
 
 Lucky us, everything needed to do a build is provided in a simple script, so we simply run the command:
 
-    ./build-rr hw
+    ./build-rr.sh hw
 
 This will take a while as you are compiling both C and C++ code (you should see a lot of text streaming by your terminal). Once you are done (you will know because it says "build-rr ran successfully") you must add the path of app-tools to your user path. This can be done quickly by typing this in (if you use Bash):
 
@@ -48,9 +48,15 @@ If you run into problems please document all the steps you took and all the logs
 Now that you have the toolchain installed, lets find a Rump unikernel that fits our needs. Lucky for us, one that builds Nginx already exists! You'll want to download that project into a new directory.
 
     git clone http://repo.rumpkernel.org/rumprun-packages
-    cd nginx
+    cd rumprun-packages/
 
-If you look inside your app-tools path you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`.
+
+
+Previously, you had added rumprun's app-tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
+
+Now that you have configured your package system, lets enter into nginx.
+
+    `cd nginx`
 
 You will need to install a program called `genisoimage` onto your system to build an ISO file which can be used to load the image onto bare metal. If you're having a hard time finding the package: `genisoimage` is included in a package called `cdrkit` on many systems.
 
@@ -58,7 +64,7 @@ So all we need to do right now is run make, and point the C compiler to
 the version we just made with the toolchain.  We assume you'll be compiling
 for 64bit x86:
 
-    make CC=x86_64-rumprun-netbsd-gcc
+    make
 
 And that's created the Nginx part of the unikernel into `./bin/nginx`. We're almost ready, all that's left is to "bake" the image. Lets see what platforms you can bake for by using the command:
 
