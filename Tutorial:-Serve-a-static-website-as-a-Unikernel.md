@@ -145,6 +145,22 @@ Now all you need to do to see new content is to re-launch the service using `rum
 
 If you have issues reconnecting, double check that you haven't lost your tap0 device when you killed your emulator. It may have lost its IP address or gone into a "down" state.
 
-# 5. Go forth and be awesome
+# 5. Use HTTPS
+
+A few minor tweaks need to be made to the configuration of this rumprun package.
+
+1. The Makefile needs the addition of `--with-http_ssl_module \` when it compiles. Please add it to the variable `NGINX_CONF_OPTS`.
+2. `data/config/nginx.conf` needs to be configured for SSL, so under the `server {` section please add:
+
+    listen 443 ssl;
+    listen [::]:443 ssl
+    ssl_certificate /data/conf/ssl-cert.crt
+    ssl_certificate_key /data/conf/ssl-cert.key
+
+This is enough to get you set up with a self-signed cert if you've researched "how to generate a self-signed certificate for nginx". If you want to use this in production you will want to consult the nginx manual for more options based on your needs to avoid certificate errors. Feel free to move the certificates to a different location if you wish.
+
+Once done, remove any build artifacts in `./build/`, re-run the `make` command and the previous rumpbake step. Finally, launch with rumprun and you will be serving the site on HTTPS.
+
+# 6. Go forth and be awesome
 
 Impress your friends and colleagues with your new skills. You are able to perform all the basics needed to host your own unikernel applications based on the Rump Kernel. You'll be able to scale with server loads up and down in the blink of an eye. You also know the basics to build on more interactive things like running a PHP applications in an immutable image, or run an application without the operating system directly on hardware..
