@@ -147,15 +147,14 @@ If you have issues reconnecting, double check that you haven't lost your tap0 de
 
 # 5. Use HTTPS
 
-A few minor tweaks need to be made to the configuration of this rumprun package.
+Just like a typical nginx install, `nginx.conf` needs to be configured for SSL, so under the `server {` section please add:
 
-1. The Makefile needs the addition of `--with-http_ssl_module \` when it compiles. Please add it to the variable `NGINX_CONF_OPTS`.
-2. `data/config/nginx.conf` needs to be configured for SSL, so under the `server {` section please add:
-
+```
     listen 443 ssl;
     listen [::]:443 ssl
     ssl_certificate /data/conf/ssl-cert.crt
     ssl_certificate_key /data/conf/ssl-cert.key
+```
 
 This is enough to get you set up with a self-signed cert if you've researched "how to generate a self-signed certificate for nginx". If you want to use this in production you will want to consult the nginx manual for more options based on your needs to avoid certificate errors. Feel free to move the certificates to a different location if you wish.
 
