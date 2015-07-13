@@ -12,6 +12,7 @@ A Rump Kernel lets you pick and choose drivers from the anykernel that you find 
 2. Getting nginx to build and launch on QEMU (although, you could use KVM or Xen)
 3. Connecting to QEMU
 4. Putting our static site into the nginx guest.
+5. Serving content over HTTPS
 
 Note: This is all experimental and you may need to tweak some scripts. There will be an explanation of the tools in enough detail that you will have a better chance at figuring out how to fix things if something goes wrong. If you're really stuck please contact [[the community|Info:-Community]] for assistance.
 
