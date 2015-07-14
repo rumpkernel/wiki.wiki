@@ -87,6 +87,9 @@ into our path so that we can execute the compiler later:
 $ export PATH="${PATH}:$(pwd)/app-tools"
 ```
 
+> NOTE: On some Linux distros where /bin/sh is (a symlink to) dash,
+> the build might fail with a message like "pci.c not found". Work around
+> it by changing /bin/sh to point to bash instead.
 
 2. Building applications
 ========================
