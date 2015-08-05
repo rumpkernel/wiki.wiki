@@ -1,4 +1,6 @@
-This page is divided into following subsections:
+This page contains links to various publications and talks on the rump kernel ecosystem.  Note that each entry represents the understandings of the respective author(s) at the time.
+
+The page is divided into following subsections:
 
 * [[Articles|Info:-Publications-and-talks#articles-and-publications]].  If the article was presented, link to video/slides may be included.  All entries in this subsection _must_ have a `[paper]` link.
 * [[Talks|Info:-Publications-and-talks#talks]], with links to either the video or slides.  Conference presentations without an accompanying paper go into this subsection.
