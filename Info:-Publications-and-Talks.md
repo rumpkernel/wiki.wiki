@@ -86,6 +86,7 @@ Theses
 Blog posts
 ----------
 
+-   [On rump kernels and the Rumprun unikernel](https://blog.xenproject.org/2015/08/06/on-rump-kernels-and-the-rumprun-unikernel/) (Xen blog, 2015)
 -   [An Internet-Ready OS From Scratch in a Week — Rump Kernels on Bare
     Metal](http://blog.netbsd.org/tnf/entry/an_internet_ready_os_from) (NetBSD blog, 2014)
 -   [Running rump kernels and applications on Xen without a full
