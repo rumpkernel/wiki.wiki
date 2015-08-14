@@ -1,5 +1,11 @@
 Project News (limited to 8 items):
 
+__August, 2015__:
+Status report and where rump kernels are headed, 2015 edition [post](https://www.freelists.org/post/rumpkernel-users/status-report-and-where-rump-kernels-are-headed-2015-edition)
+
+__August, 2015__:
+Initial support for ARM on the Rumprun unikernel [announcement](https://www.freelists.org/post/rumpkernel-users/ARMintegratorcp-support-for-rumprun)
+
 __July, 2015__:
 Packages repository for [rumprun](http://repo.rumpkernel.org/rumprun) created: [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
 
@@ -17,9 +23,3 @@ fs-utils is now hosted under repo.rumpkernel.org ([link](http://repo.rumpkernel.
 
 __October 10, 2014__:
 Article published in USENIX ;login: magazine's October issue ([link](http://rumpkernel.org/misc/usenix-login-2014/))
-
-__October 1, 2014__:
-Rump kernel logo and licensing terms announced ([link](http://permalink.gmane.org/gmane.comp.rumpkernel.user/439))
-
-__September 24, 2014__:
-First rump kernel hackathon to be held in London November 26 ([[link|Info:-Hackathons]])
