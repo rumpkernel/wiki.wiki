@@ -10,8 +10,8 @@ I work on many things.  Some sort of wishfully-thought short-term TODO list:
 * support fork(), low'ish priority without an immediate use case [rumprun]
 * ARM support [rumprun] \(__progressing__)
    + step 1: basic support (booting, threading, etc.).  _done_
-   + step 2: appropriate I/O device components in upstream sources. _not done_
-   + step 3: support for ARM board I/O in rumprun. _not done_
+   + step 2: support for ARM board I/O in rumprun. _done_
+   + step 3: appropriate I/O device components in upstream sources. _not done_
    + step 4: adjust rumprun for platform/board model instead of just platform. _not done_
 * fix build to support object directories [rumprun, rumpctrl]
 * re-abstract sysproxy transport to allow for non-socket implementations [rump kernels]
