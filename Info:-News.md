@@ -1,10 +1,10 @@
 Project News (limited to 8 items):
 
 __August, 2015__:
-Status report and where rump kernels are headed, 2015 edition [post](https://www.freelists.org/post/rumpkernel-users/status-report-and-where-rump-kernels-are-headed-2015-edition)
+Status report and where rump kernels are headed, 2015 edition: [post](https://www.freelists.org/post/rumpkernel-users/status-report-and-where-rump-kernels-are-headed-2015-edition)
 
 __August, 2015__:
-Initial support for ARM on the Rumprun unikernel [announcement](https://www.freelists.org/post/rumpkernel-users/ARMintegratorcp-support-for-rumprun)
+Initial support for ARM on the Rumprun unikernel: [announcement](https://www.freelists.org/post/rumpkernel-users/ARMintegratorcp-support-for-rumprun)
 
 __July, 2015__:
 Packages repository for [rumprun](http://repo.rumpkernel.org/rumprun) created: [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
