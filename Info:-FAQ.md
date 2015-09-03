@@ -19,19 +19,16 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 * [Why is there so much stress on the drivers being unmodified?](#user-content-question-5)
 * [What is the Rumprun unikernel?](#user-content-question-6)
 * [What type of programs work on the Rumprun unikernel?](#user-content-question-7)
-* [If rump kernels are a framework project, why are you building a product
-with the Rumprun unikernel?](#user-content-question-8)
+* [If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?](#user-content-question-8)
 * [What is RUMP?](#user-content-question-9)
 * [Are rump kernels multiprocessor-ready?](#user-content-question-10)
 * [Does a rump kernel support fork and exec?](#user-content-question-11)
-* [What sort of licenses are rump kernels and the Rumprun unikernel
-available under?](#user-content-question-12)
+* [What sort of licenses are rump kernels and the Rumprun unikernel available under?](#user-content-question-12)
 * [How can I/we support the rump kernel project?](#user-content-question-13)
 * [Can I/we support the project financially?](#user-content-question-14)
 * [How do I/we contribute code back to the project?](#user-content-question-15)
 * [Can you suggest some projects?](#user-content-question-16)
-* [What do I do if I just want a feature without the money to hire someone
-or time/skillset/etc. to implement it myself?](#user-content-question-17)
+* [What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?](#user-content-question-17)
 
 # Questions and Answers
 
@@ -156,8 +153,7 @@ the drivers provided by rump kernels.
 
 
 <a name=user-content-question-8></a>
-### If rump kernels are a framework project, why are you building a product
-with the Rumprun unikernel?
+### If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?
 
 Since it is difficult to "sell" a framework unless people can evaluate
 concrete use cases, there were some efforts to show that rump kernels
@@ -205,8 +201,7 @@ http://book.rumpkernel.org/.
 
 
 <a name=user-content-question-12></a>
-### What sort of licenses are rump kernels and the Rumprun unikernel
-available under?
+### What sort of licenses are rump kernels and the Rumprun unikernel available under?
 
 The license is BSD or equivalent (e.g. ISC).  Since rump kernels are
 intended to be applicable for static linking into arbitrary environments,
@@ -257,8 +252,7 @@ projects.
 
 
 <a name=user-content-question-17></a>
-### What do I do if I just want a feature without the money to hire someone
-or time/skillset/etc. to implement it myself?
+### What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?
 
 File an issue report.  If it's a widely desired feature, someone will
 most likely get around to implementing it eventually, and the chance of
