@@ -37,12 +37,14 @@ function err(msg) {
 {
 	if (state == QUESTION) {
 		q[curq] = q[curq] space $O
+		space = " "
 	} else if (state == ANSWER) {
 		a[curq] = a[curq] space $0
+		space = "\n"
 	} else {
 		intro = intro space $0
+		space = "\n"
 	}
-	space = "\n"
 }
 
 END {
