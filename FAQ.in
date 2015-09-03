@@ -144,7 +144,7 @@ application level disappear.  So, even though rump kernels support SMP,
 the recommendation is to try to avoid that 1990's software architecture
 and partition better -- unlike with traditional OS kernels which conflate
 the OS and drivers, you can run a rump kernel instance per driver.
-For example, the Rumprun unikernel does not not support SMP, again
+For example, the Rumprun unikernel does not support SMP, again
 because of simplicity reasons.
 
 	_Q_
