@@ -86,7 +86,7 @@ unnecessary pain.
 What is the Rumprun unikernel?
 	_A_
 We will assume that you know what
-a [unikernel](https://en.wikipedia.org/Unikernel) is.  The Rumprun
+a [unikernel](https://en.wikipedia.org/wiki/Unikernel) is.  The Rumprun
 unikernel is quite simply a unikernel built on top of a very simple
 foundation by glueing rump kernel components and an existing POSIX
 libc together.  The strength of the Rumprun unikernel stems from, again,
