@@ -1,4 +1,5 @@
-Rump kernel community resources:
+Rump kernel community user resources:
+-------------------------------------
 
 __Mailing list__:
 rumpkernel-users@freelists.org.  You can [subscribe here](https://www.freelists.org/list/rumpkernel-users) or browse the [archives](https://www.freelists.org/archive/rumpkernel-users/) (for archives before 3/2015, see [here](http://blog.gmane.org/gmane.comp.rumpkernel.user)).
@@ -9,8 +10,14 @@ If new to IRC and unsure how to join the conversation, please visit https://webc
 
 __Twitter__: [@rumpkernel](https://twitter.com/rumpkernel)
 
-Information for contributors:
------------------------------
+For contributors:
+-----------------
 
+__Mailing list__ (for commit messages and CI build results):
+rumpkernel-builds@freelists.org.  You can [subscribe here](https://www.freelists.org/list/rumpkernel-builds).
+
+__IRC__: `#rumpkernel-builds` on irc.freenode.net, commit messages and CI build results.
+
+__Developer meta-documentation__:
 * [Rump kernel contribution guidelines](http://www.rumpkernel.org/contrib.html)
 * [Wiki editing guidelines](http://repo.rumpkernel.org/wiki)
