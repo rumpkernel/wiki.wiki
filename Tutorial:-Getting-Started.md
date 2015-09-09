@@ -144,7 +144,7 @@ drwxr-xr-x   2 root root  4096 Jul 23 23:01 bin
 In case you are wondering if we should have used `rumpctrl_hostcmd` to run
 `rump_server` when we restarted it, you are on the right track.  We did not
 do that because `rumpctrl_hostcmd` had not been introduced yet and because
-we are sure that the is no `rump_server` rumpctrl command (well, at least
+we are sure that there is no `rump_server` rumpctrl command (well, at least
 __I__ am sure).
 
 Note: shell redirects or `cd` will not work with rumpctrl.  The behaviour expected -- the shell is running in host userspace, not guest userspace -- but needs to be taken into account.
