@@ -212,14 +212,14 @@ $ ../../../../../obj/tooldir/rumpmake
       build  libtmpfs/librumpfs_tmpfs.a
       build  libtmpfs/librumpfs_tmpfs_pic.a
       build  libtmpfs/librumpfs_tmpfs.so.0.0
-$ ../../../../../rumptools/rumpmake install
+$ ../../../../../obj/tooldir/rumpmake install
     install  /home/pooka/tmp/demo/br/obj/tooldir/dest/usr/lib/librumpfs_tmpfs.a
     install  /home/pooka/tmp/demo/br/obj/tooldir/dest/usr/lib/librumpfs_tmpfs_pic.a
     install  /home/pooka/tmp/demo/br/obj/tooldir/dest/usr/lib/librumpfs_tmpfs.so.0.0
 ```
 
 (Yes, the pathname to rumpmake isn't exactly convenient.  You would
-normally for example put the rumptools directory in your PATH).
+normally for example put the rump tooldir directory in your PATH).
 
 Now, we need to (re)start rump_server after building and installing
 the driver.  In terminal 1, after having exited gdb, run rump_server as
