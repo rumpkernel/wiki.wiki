@@ -11,7 +11,7 @@ The tutorial has been tested on x86_64 Ubuntu 13.10 Linux.
 
 Throughout the tutorial, we will be using three separate terminals.
 For clarity, we will state which terminal to run the commands in.
-As you gain experitise, you will not necessarily need three terminals
+As you gain expertise, you will not necessarily need three terminals
 for the same tasks, but here we do it for simplicity.
 
 We assume that you run all commands in the tutorial from a single
