@@ -17,11 +17,11 @@ Articles and publications
   +  _Justin Cormack_
   + AsiaBSDCon 2015
   + see title for summary ;-)
-  + fun fact: slides are hosted on a rumprun stack running on Xen
+  + fun fact: slides are hosted on a Rumprun stack running on Xen
 - __Rump Kernels: No OS? No Problem!__ [[paper](http://rumpkernel.org/misc/usenix-login-2014/)]
   +  _Antti Kantee, Justin Cormack_
   + USENIX ;login:, October 2014
-  + summary of rump kernels, especially from the perspective of rumprun.
+  + summary of rump kernels, especially from the perspective of Rumprun.
 - __Rump Device Drivers: Shine On You Kernel Diamond__ [[paper](http://ftp.NetBSD.org/pub/NetBSD/misc/pooka/tmp/rumpdev.pdf), [video](http://www.youtube.com/watch?v=3AJNxa33pzk)]
   + _Antti Kantee_
   + AsiaBSDCon 2010
@@ -53,7 +53,7 @@ Talks
 - __Rumprun for Rump Kernels: Instant Unikernels for POSIX applications__ [[slides](http://operatingsystems.io/slides/rumprun-rump-kernels-lucina.pdf)]
   + _Martin Lucina_
   + New Directions in Operating Systems, 2014
-  + demonstrates the rumprun tool for deploying Rump Kernels as Unikernels on Xen
+  + demonstrates the `rumprun` tool for deploying Rump Kernels as Unikernels on Xen
 - __Rump kernels and {why,how} we got here__ [[video](https://www.youtube.com/watch?v=GoB73cVyScI), [slides](http://operatingsystems.io/slides/rumpkernel.pdf)]
   + _Antti Kantee_
   + overview and history

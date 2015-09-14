@@ -42,7 +42,7 @@ Running
 The model of operation is such that the rump kernel runs in a separate
 domain from the control applications.  The rumpctrl utilities run as
 userspace processes, and the rump kernel can be for example a userspace
-rump kernel server, or a rumprun unikernel running on Xen.
+rump kernel server, or a Rumprun unikernel running on Xen.
 
 The environment variable `$RUMP_SERVER` determines which method and
 address the rumpctrl utility uses for communicating with the rump kernel.
@@ -105,4 +105,4 @@ FAQ
 ===
 
 - Why does shell redirecting not work?  E.g. `wpa_passphrase net passkey > wpa.conf` creates the config file on the host instead of in the rump kernel.
-    - Your shell is not a rumpctrl program, so shell redirects are interpreted in host context.  As a workaround, use `dd`, which is a rumprun program, e.g. `wpa_passphrase net passkey | dd of=wpa.conf`
+    - Your shell is not a rumpctrl program, so shell redirects are interpreted in host context.  As a workaround, use `dd`, which is a Rumprun program, e.g. `wpa_passphrase net passkey | dd of=wpa.conf`

@@ -1,21 +1,21 @@
-The page describes the [rumprun
+The page describes the [Rumprun
 repository](http://repo.rumpkernel.org/rumprun).
 If you are completely unfamiliar the rump kernel ecosystem, we suggest following
 the [[Getting Started Tutorial|Tutorial:-Getting-Started]] before attempting to
 read the rest of this page.
 
-The rumprun repository provides the
-rumprun unikernel for various platforms.  Rumprun uses the drivers offered
+The Rumprun repository provides the
+Rumprun unikernel for various platforms.  Rumprun uses the drivers offered
 by rump kernels, adds a libc and an application environment on top, and
 provides a toolchain with which to build existing POSIX-y applications
-as rumprun unikernels.
+as Rumprun unikernels.
 
-The strong point of the rumprun unikernel is that thanks to a foundation
-of rump kernels, rumprun will support a great deal of existing
-application-level software without the need to port it to rumprun or
+The strong point of the Rumprun unikernel is that thanks to a foundation
+of rump kernels, Rumprun will support a great deal of existing
+application-level software without the need to port it to Rumprun or
 rewrite functionality.  Benefits of unikernels are still retained, and
 the memory footprint and service bootstrap time is a fraction of that
-of a full OS.  Yet, the application performance that rumprun provides
+of a full OS.  Yet, the application performance that Rumprun provides
 can exceed that of a full OS.
 
 Limitations include applications which do not fit into a single-process
@@ -24,7 +24,7 @@ limitation is that the build system used by the application must support
 cross-compilation.  If necessary, these limitations may typically be
 overcome with a small amount of porting work.
 
-Platforms currently support by rumprun are hw/x86+x64 and Xen/x86+x64,
+Platforms currently support by Rumprun are hw/x86+x64 and Xen/x86+x64,
 with more being worked on.  Platform support is modular with the maximal
 amount of code shared between platforms, and generally speaking only
 bootstrap code and glue to I/O devices and the clock are required for
@@ -40,7 +40,7 @@ Major subsections on this page are:
 Building
 ========
 
-There are three stages to building a runnable rumprun unikernel.  We will
+There are three stages to building a runnable Rumprun unikernel.  We will
 first give an overview of the steps, and detail the procedures in
 subsequent sections.
 
@@ -52,8 +52,8 @@ of the build process consists invariably of executing one command,
 the syntax of which is detailed below.
 
 Second, you must build the application of your choosing and produce the
-runnable rumprun unikernel image.  Notably, the build process never
-runs on a rump kernel, and therefore the rumprun unikernel is always
+runnable Rumprun unikernel image.  Notably, the build process never
+runs on a rump kernel, and therefore the Rumprun unikernel is always
 cross-compiled.  For software with proper cross-compilation support,
 this second phase can be as simple as setting `$CC` and compiling the
 software as usual.
@@ -85,7 +85,7 @@ becomes necessary when you want to build for a non-native machine
 architecture.  For example, assuming you are building on x86 and want to
 build for some ARM variant, you would supply something in the likes of
 `CC=arm-crosscompiler`.  Notably, the `CC` you supply at this stage will
-also be used for building the application layers of the rumprun unikernel,
+also be used for building the application layers of the Rumprun unikernel,
 assuming you follow the method described below.
 
 You can also specify additional flags to the toolchain in the following

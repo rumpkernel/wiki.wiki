@@ -1,6 +1,6 @@
 -   [Scripts for building rump kernels for POSIX
     systems](http://repo.rumpkernel.org/buildrump.sh)
--   The [rumprun](http://repo.rumpkernel.org/rumprun/) package
+-   The [Rumprun](http://repo.rumpkernel.org/rumprun/) package
     allows portable building and running of unmodified NetBSD userspace
     applications -- extremely useful for configuring rump kernels (e.g.
     network interfaces and routing tables)

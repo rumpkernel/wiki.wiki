@@ -7,7 +7,7 @@ Wiki pages of repositories:
 - [[pci-userspace|Repo:-pci-userspace]]
 - [[rump-pktgenif|Repo:-rump-pktgenif]]
 - [[rumpctrl|Repo:-rumpctrl]]
-- [[rumprun|Repo:-rumprun]]
+- [[Rumprun|Repo:-rumprun]]
 
 The Big Picture
 ===============
@@ -38,7 +38,7 @@ DPDK network interface driver.  These specialty drivers are provided by
 various _drv_ repos, e.g. _drv-netif-dpdk_ and can be linked into rump
 kernels to provide access to additional features.
 
-The _rumprun_ repository provides our unikernel platform.  What makes it
+The _Rumprun_ repository provides our unikernel platform.  What makes it
 different from just the rump kernels provided by _buildrump.sh_?  The rump
 kernel is just a kernel, and while it will work for in-kernel workloads
 such as routing, and also for applications written against the system call
@@ -46,10 +46,10 @@ interfaces, a generic libc-using application will not work.  Rumprun adds
 the libc layer along with a toolchain for compiling applications into
 runnable unikernels.  Since rump kernels provide a near-complete POSIX-y
 system call interface, you can run a great deal of existing, unmodified
-application software using the rumprun unikernel suite.
+application software using the Rumprun unikernel suite.
 
 The relationship between the _anykernel_ (src-netbsd), rump kernels
-(which are built using buildrump.sh) and the _unikernel_ (rumprun) is
+(which are built using buildrump.sh) and the _unikernel_ (Rumprun) is
 visualized by the following picture:
 
 ![anyunirumpkernel](https://raw.githubusercontent.com/rumpkernel/wiki/master/img/anyunirumpkernel.png) 
@@ -60,9 +60,9 @@ mtools, fs-utils provides essentially the same functionality, except
 that it work with all file system driver backend supported by rump
 kernels and provides the same usage as the regular Unix tools (e.g. the
 20-or-so flags of __ls__ are available).  One could call the _fs-utils_
-tools unikernels and implement them using _rumprun_.  The reason for the
+tools unikernels and implement them using _Rumprun_.  The reason for the
 standalone implementation is historical: fs-utils were created originally
-in 2008 when the rumprun unikernel did not exist.  Currently, fs-utils
+in 2008 when the Rumprun unikernel did not exist.  Currently, fs-utils
 is not broken so we have not had a dire need to fix it.
 
 TODO: rumpctrl

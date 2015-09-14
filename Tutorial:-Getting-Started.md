@@ -1,6 +1,6 @@
 This tutorial is meant as an up-to-date guide for people coming across rump kernels for the first time, and wanting to understand them and/or to use them.  There are two parts.  First we list a few items of suggested reading.  The second, and bulk, part of this tutorial is about playing around with the code.  People interested only in playing around with the code can [[skip the reading|Tutorial:-Getting-Started#hands-on]].
 
-Notably, this tutorial will only cover basic rump kernel matters.  If you are interested in the [[rumprun unikernel|Repo:-rumprun]], it is not absolutely necessary to follow this tutorial (although you will gain a lot of applicable knowledge).  If you want to skip straight to rumprun, see the links at the bottom of this tutorial. 
+Notably, this tutorial will only cover basic rump kernel matters.  If you are interested in the [[Rumprun unikernel|Repo:-rumprun]], it is not absolutely necessary to follow this tutorial (although you will gain a lot of applicable knowledge).  If you want to skip straight to Rumprun, see the links at the bottom of this tutorial. 
 
 If you find this tutorial lacking in any way, please suggest improvements on the rump kernel mailing list (see the [[Community|Info:-Community]] page for more info on the list).
 
@@ -196,10 +196,10 @@ rump kernel namespace.  Check out the
 [rump server manpage](http://man.netbsd.org/cgi-bin/man-cgi?rump_server++NetBSD-current)
 if you need more information about the `-d` parameter.
 
-Building applications for the rumprun unikernel
+Building applications for the Rumprun unikernel
 ===============================================
 
-The process of building applications for rumprun is detailed in other Tutorials:
+The process of building applications for Rumprun is detailed in other Tutorials:
 
 * [[Tutorial: Building Rumprun Unikernels]]
 * [[Tutorial: Serve a static website as a Unikernel]]

@@ -1,4 +1,4 @@
-You will learn how to use the rumprun toolchain to build a unikernel which hosts your very own static site served by Nginx.
+You will learn how to use the Rumprun toolchain to build a unikernel which hosts your very own static site served by Nginx.
 
 This page is focused on giving application and web developers the steps and knowledge to get running with a basic Rump Kernel based unikernel. This tutorial assumes you are are on a GNU/Linux or BSD system and familiar with command line basics.
 
@@ -18,7 +18,7 @@ Note: This is all experimental and you may need to tweak some scripts. There wil
 
 # 1. Getting "Rumprun"
 
-The rumprun repo provides the tools someone who develops unikernels based on rump kernel would need. There are debugging scripts for the kernels, and compiler tools to help build kernels. The repo also includes NetBSD drivers as a dependency. We only need to worry about building the repo and using the tools it provides.
+The Rumprun repo provides the tools someone who develops unikernels based on rump kernel would need. There are debugging scripts for the kernels, and compiler tools to help build kernels. The repo also includes NetBSD drivers as a dependency. We only need to worry about building the repo and using the tools it provides.
 
 First we'll need to download the repository and its dependencies:
 
@@ -53,7 +53,7 @@ Now that you have the toolchain installed, lets find a Rump unikernel that fits 
 
 
 
-Previously, you had added rumprun's app-tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
+Previously, you had added Rumprun's app-tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
 
 Now that you have configured your package system, lets enter into nginx.
 
