@@ -47,7 +47,7 @@ Running a rump kernel
 
 First, we need to bootstrap the rump kernel and access the file system
 driver.  There are many way to do this, but the easiest way is to run
-`rump_server` and use rumprun-posix commands for driving the server.  This is
+`rump_server` and use rumpctrl commands for driving the server.  This is
 also the route that we will take.
 
 We need a configuration which supports the tmpfs file system driver we
@@ -86,7 +86,7 @@ We gave a relative pathname to a unix socket.  If you do a directory
 listing in the current directory while the server is running, you will
 see a file system socket `ctrl`.
 
-Now, we will use rumprun-posix in terminal 2:
+Now, we will use rumpctrl in terminal 2:
 ```
 $ . ./rc/rumpctrl.sh
 rumpctrl (NULL)$ export RUMP_SERVER=unix://ctrl
