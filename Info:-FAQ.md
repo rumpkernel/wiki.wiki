@@ -203,11 +203,13 @@ http://book.rumpkernel.org/.
 <a name=user-content-question-12></a>
 ### What sort of licenses are rump kernels and the Rumprun unikernel available under?
 
-The license is BSD or equivalent (e.g. ISC).  Since rump kernels are
-intended to be applicable for static linking into arbitrary environments,
-we do not include GPL in the core.  You are, of course, free to choose
-your favorite license for any project in which you use rump kernels,
-the BSD license does not restrict your freedom.
+The project license is 2-clause BSD.  We include a variety of free+open
+software components written by others.  Those components are predominantly
+of BSD/ISC license.  Since rump kernels are intended to be applicable
+for static linking into arbitrary environments, we do not include GPL
+in the core.  You are, of course, free to choose your favorite license
+for any project in which you use rump kernels, the BSD license does not
+restrict your freedom.
 
 
 <a name=user-content-question-13></a>
