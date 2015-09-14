@@ -6,11 +6,8 @@ system hierarchy.  To satisfy these demands, we mount file systems in
 the rump kernel file system namespace.  Any file system type, e.g. NFS,
 would do, but it's usually simplest mount a prepopulated image.
 
-## rumprun/xen
+## [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
 
-For rumprun/xen, we supply prepopulated images in
-http://repo.rumpkernel.org/rumprun/tree/master/platform/xen/img.
-The same images can be applied to other "standalone" scenarios as well.
-If your host does not support FFS, you can still examine and modify the
-images using the portable [fs-utils](https://github.com/stacktic/fs-utils)
-tool suite.
+Rumprun-packages automatically supplies a file system image containing
+the necessary config files for every piece of software which requires
+them.  See the `stubetc` package for minimal `/etc` contents.
