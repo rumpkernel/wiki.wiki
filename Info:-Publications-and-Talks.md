@@ -46,6 +46,10 @@ Articles and publications
 Talks
 -----
 
+- __Deploying Real-World Software Today as Unikernels on Xen with Rumprun__ [[video](https://www.youtube.com/watch?v=2v-ItlQ324I)]
+  + _Martin Lucina_
+  + Xen Project Developer Summit, 2015
+  + demonstrates deploying a full RAMP stack (Nginx, MySQL, PHP) with Rumprun on Xen
 - __Development of vxlan(4) using rump kernel__ [video upcoming, [slides](http://www.netbsd.org/gallery/presentations/goda/2015_AsiaBSDCon/development_of_vxlan_using_rumpkernel.pdf)]
   + _Kazuya GODA_
   + AsiaBSDCon 2015 NetBSD BoF
