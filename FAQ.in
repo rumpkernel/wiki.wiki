@@ -182,7 +182,7 @@ we do not include GPL in the core.  You are, of course, free to choose
 your favorite license for any project in which you use rump kernels.
 
 A detailed per-driver license is available at least from the
-[web page of the Debian package for rump kernels](https://ftp-master.debian.org/new/rumpkernel_0~20150715-1.html).
+[web page of the Debian package for rump kernels](https://ftp-master.debian.org/new/rumpkernel_0~20150715-1.html#binary-librump0-copyright).
 Note: while we are very thankful that such a listing exists, we make no
 guarantees about it being perfectly correct.  Where pertinent, it is your
 [legal department's] responsibility to verify the list against the actual
