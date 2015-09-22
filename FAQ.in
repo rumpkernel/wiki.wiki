@@ -52,9 +52,10 @@ revolving around rump kernels, see e.g.
 	_Q_
 Where can I get a full and correct technical description of the concepts?
 	_A_
-See book.rumpkernel.org.  Notably, like books in general, it describes a
-snapshot of the world at the time of writing.  The fundamental concepts
-have not gone out of date, but the use cases and motivations have widened.
+See http://book.rumpkernel.org/.  Notably, like books in general, it
+describes a snapshot of the world at the time of writing.  The fundamental
+concepts have not gone out of date, but the use cases and motivations
+have widened.
 
 	_Q_
 Why not simply use an operating system?
