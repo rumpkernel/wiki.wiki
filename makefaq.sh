@@ -68,7 +68,10 @@ END {
 	print ""
 
 	for (i = 0; i <= curq; i++) {
-		printf("* [%s](#%squestion-%d)\n", q[i], nameprefix, i);
+		qtag[i] = q[i]
+		sub("\\?$", "", qtag[i])
+		gsub("[^A-Za-z0-9]", "_", qtag[i])
+		printf("* [%s](#%s%s)\n", q[i], nameprefix, qtag[i]);
 	}
 
 	print ""
@@ -76,8 +79,8 @@ END {
 
 	for (i = 0; i <= curq; i++) {
 		printf("\n");
-		printf("<a name=%squestion-%d></a>\n### %s\n", \
-		    nameprefix, i, q[i]);
+		printf("<a name=%s%s></a>\n### %s\n", \
+		    nameprefix, qtag[i], q[i]);
 		printf("\n%s\n", a[i]);
 	}
 }' < ${INPUT} > Info:-FAQ.md
