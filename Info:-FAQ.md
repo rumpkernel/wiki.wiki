@@ -87,9 +87,10 @@ revolving around rump kernels, see e.g.
 <a name=user-content-Where_can_I_get_a_full_and_correct_technical_description_of_the_concepts></a>
 ### Where can I get a full and correct technical description of the concepts?
 
-See book.rumpkernel.org.  Notably, like books in general, it describes a
-snapshot of the world at the time of writing.  The fundamental concepts
-have not gone out of date, but the use cases and motivations have widened.
+See http://book.rumpkernel.org/.  Notably, like books in general, it
+describes a snapshot of the world at the time of writing.  The fundamental
+concepts have not gone out of date, but the use cases and motivations
+have widened.
 
 
 <a name=user-content-Why_not_simply_use_an_operating_system></a>
