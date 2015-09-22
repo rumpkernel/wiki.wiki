@@ -95,19 +95,20 @@ unnecessary pain.
 	_Q_
 What is the Rumprun unikernel?
 	_A_
-We will assume that you know what
-a [unikernel](https://en.wikipedia.org/wiki/Unikernel) is.  The Rumprun
-unikernel is quite simply a unikernel built on top of a very simple
-foundation by glueing rump kernel components and an existing POSIX
-libc together.  The strength of the Rumprun unikernel stems from, again,
-unmodified drivers.  Since all of the drivers which the applications use
-are unmodified, most POSIX applications will work exactly like under a
-regular OS.  However, you will still get unikernel benefits.
+We will assume that you know what a
+[unikernel](https://en.wikipedia.org/wiki/Unikernel) is.  The Rumprun
+unikernel consists of rump kernel components glued on to a very simple
+low-level bootstrap and scheduling layer.  Rumprun also supports an
+optional libc and a POSIX'y application interface.  The strength of the
+Rumprun unikernel stems from, again, unmodified drivers.  Since the
+drivers used in the unikernel stack are unmodified, both I/O devices
+(network, storage, etc.) and POSIX applications will work like under a
+regular OS.  However, you still get unikernel benefits.
 
 	_Q_
 What type of programs work on the Rumprun unikernel?
 	_A_
-As indicated above, "most" will work, now we just have to define "most".
+Most applications will work, and now we just have to define "most".
 For simplicity reasons, the Rumprun unikernel does not support virtual
 memory -- unnecessary in a unikernel -- nor does it support signals the
 traditional way.  That means that programs which absolutely depend on
