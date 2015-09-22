@@ -170,7 +170,7 @@ really well.
 
 It is a early backronym that has not been used in any official context
 since early 2010.  All references to rump kernels in new material should
-use "rump kernel(s)", not "RUMP".
+use "rump kernel(s)", not "RUMP" (and not "rump" or "Rump" either).
 
 
 <a name=user-content-Are_rump_kernels_multiprocessor_ready></a>
