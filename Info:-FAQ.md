@@ -11,28 +11,28 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 
 # Questions (with links to answers)
 
-* [What is a rump kernel?](#user-content-question-0)
-* [What problems do rump kernels solve?](#user-content-question-1)
-* [What is the anykernel?](#user-content-question-2)
-* [Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?](#user-content-question-3)
-* [Why not simply use an operating system?](#user-content-question-4)
-* [Why is there so much stress on the drivers being unmodified?](#user-content-question-5)
-* [What is the Rumprun unikernel?](#user-content-question-6)
-* [What type of programs work on the Rumprun unikernel?](#user-content-question-7)
-* [If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?](#user-content-question-8)
-* [What is RUMP?](#user-content-question-9)
-* [Are rump kernels multiprocessor-ready?](#user-content-question-10)
-* [Does a rump kernel support fork and exec?](#user-content-question-11)
-* [What sort of licenses are rump kernels and the Rumprun unikernel available under?](#user-content-question-12)
-* [How can I/we support the rump kernel project?](#user-content-question-13)
-* [Can I/we support the project financially?](#user-content-question-14)
-* [How do I/we contribute code back to the project?](#user-content-question-15)
-* [Can you suggest some projects?](#user-content-question-16)
-* [What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?](#user-content-question-17)
+* [What is a rump kernel?](#user-content-What_is_a_rump_kernel)
+* [What problems do rump kernels solve?](#user-content-What_problems_do_rump_kernels_solve)
+* [What is the anykernel?](#user-content-What_is_the_anykernel)
+* [Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?](#user-content-Is_a_rump_kernel_the_same_as_an_anykernel_or_unikernel_exokernel__otherkernel)
+* [Why not simply use an operating system?](#user-content-Why_not_simply_use_an_operating_system)
+* [Why is there so much stress on the drivers being unmodified?](#user-content-Why_is_there_so_much_stress_on_the_drivers_being_unmodified)
+* [What is the Rumprun unikernel?](#user-content-What_is_the_Rumprun_unikernel)
+* [What type of programs work on the Rumprun unikernel?](#user-content-What_type_of_programs_work_on_the_Rumprun_unikernel)
+* [If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?](#user-content-If_rump_kernels_are_a_framework_project__why_are_you_building_a_product_with_the_Rumprun_unikernel)
+* [What is RUMP?](#user-content-What_is_RUMP)
+* [Are rump kernels multiprocessor-ready?](#user-content-Are_rump_kernels_multiprocessor_ready)
+* [Does a rump kernel support fork and exec?](#user-content-Does_a_rump_kernel_support_fork_and_exec)
+* [What sort of licenses are rump kernels and the Rumprun unikernel available under?](#user-content-What_sort_of_licenses_are_rump_kernels_and_the_Rumprun_unikernel_available_under)
+* [How can I/we support the rump kernel project?](#user-content-How_can_I_we_support_the_rump_kernel_project)
+* [Can I/we support the project financially?](#user-content-Can_I_we_support_the_project_financially)
+* [How do I/we contribute code back to the project?](#user-content-How_do_I_we_contribute_code_back_to_the_project)
+* [Can you suggest some projects?](#user-content-Can_you_suggest_some_projects)
+* [What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?](#user-content-What_do_I_do_if_I_just_want_a_feature_without_the_money_to_hire_someone_or_time_skillset_etc__to_implement_it_myself)
 
 # Questions and Answers
 
-<a name=user-content-question-0></a>
+<a name=user-content-What_is_a_rump_kernel></a>
 ### What is a rump kernel?
 
 A rump kernel is a composition of componentized drivers.  More
@@ -47,7 +47,7 @@ extra policy out makes a rump kernel lightweight and straightforward to
 integrate into any environment.
 
 
-<a name=user-content-question-1></a>
+<a name=user-content-What_problems_do_rump_kernels_solve></a>
 ### What problems do rump kernels solve?
 
 Drivers are necessary for software to be able to interact.  For example,
@@ -62,7 +62,7 @@ can then use in whatever way to see fit without having to include the
 baggage that an operating system would load you with.
 
 
-<a name=user-content-question-2></a>
+<a name=user-content-What_is_the_anykernel></a>
 ### What is the anykernel?
 
 The anykernel architecture allows creating rump kernels from _unmodified_
@@ -74,14 +74,14 @@ process of making the kernel SMP-scalable: lots of small, judiciously
 applied changes which all work towards a goal.
 
 
-<a name=user-content-question-3></a>
+<a name=user-content-Is_a_rump_kernel_the_same_as_an_anykernel_or_unikernel_exokernel__otherkernel></a>
 ### Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?
 
 No.  The terms are distinct for the simple reason that they refer to
 different concepts.
 
 
-<a name=user-content-question-4></a>
+<a name=user-content-Why_not_simply_use_an_operating_system></a>
 ### Why not simply use an operating system?
 
 There are many reasons, e.g. security, footprint, resource consumption,
@@ -91,7 +91,7 @@ very far, so it used to be "OS or bust", and that is probably why you
 are conditioned to thinking that you __need__ an OS.
 
 
-<a name=user-content-question-5></a>
+<a name=user-content-Why_is_there_so_much_stress_on_the_drivers_being_unmodified></a>
 ### Why is there so much stress on the drivers being unmodified?
 
 As explained above, the problem with drivers is that you need so many of
@@ -118,7 +118,7 @@ unless absolutely necessary, thereby avoiding unnecessary work and
 unnecessary pain.
 
 
-<a name=user-content-question-6></a>
+<a name=user-content-What_is_the_Rumprun_unikernel></a>
 ### What is the Rumprun unikernel?
 
 We will assume that you know what
@@ -131,7 +131,7 @@ are unmodified, most POSIX applications will work exactly like under a
 regular OS.  However, you will still get unikernel benefits.
 
 
-<a name=user-content-question-7></a>
+<a name=user-content-What_type_of_programs_work_on_the_Rumprun_unikernel></a>
 ### What type of programs work on the Rumprun unikernel?
 
 As indicated above, "most" will work, now we just have to define "most".
@@ -152,7 +152,7 @@ always consider building your own, application-specific OS on top of
 the drivers provided by rump kernels.
 
 
-<a name=user-content-question-8></a>
+<a name=user-content-If_rump_kernels_are_a_framework_project__why_are_you_building_a_product_with_the_Rumprun_unikernel></a>
 ### If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?
 
 Since it is difficult to "sell" a framework unless people can evaluate
@@ -165,7 +165,7 @@ to be honest, building one was mostly an accident, but it worked out
 really well.
 
 
-<a name=user-content-question-9></a>
+<a name=user-content-What_is_RUMP></a>
 ### What is RUMP?
 
 It is a early backronym that has not been used in any official context
@@ -173,7 +173,7 @@ since early 2010.  All references to rump kernels in new material should
 use "rump kernel(s)", not "RUMP".
 
 
-<a name=user-content-question-10></a>
+<a name=user-content-Are_rump_kernels_multiprocessor_ready></a>
 ### Are rump kernels multiprocessor-ready?
 
 Yes.  However, if you can partition your workload so that you need to
@@ -187,7 +187,7 @@ For example, the Rumprun unikernel does not support SMP, again
 because of simplicity reasons.
 
 
-<a name=user-content-question-11></a>
+<a name=user-content-Does_a_rump_kernel_support_fork_and_exec></a>
 ### Does a rump kernel support fork and exec?
 
 Yes ... but this discussion gets complicated quickly.  Since a rump kernel
@@ -200,7 +200,7 @@ you want to know more, check out the gory details from
 http://book.rumpkernel.org/.
 
 
-<a name=user-content-question-12></a>
+<a name=user-content-What_sort_of_licenses_are_rump_kernels_and_the_Rumprun_unikernel_available_under></a>
 ### What sort of licenses are rump kernels and the Rumprun unikernel available under?
 
 The project license is 2-clause BSD.  We include a variety of free+open
@@ -212,7 +212,7 @@ for any project in which you use rump kernels, the BSD license does not
 restrict your freedom.
 
 
-<a name=user-content-question-13></a>
+<a name=user-content-How_can_I_we_support_the_rump_kernel_project></a>
 ### How can I/we support the rump kernel project?
 
 The best way is to use what we offer, and send feedback.  The most
@@ -222,7 +222,7 @@ your friends and colleagues about your experiences ... especially if
 they are positive ones, which we hope they are.
 
 
-<a name=user-content-question-14></a>
+<a name=user-content-Can_I_we_support_the_project_financially></a>
 ### Can I/we support the project financially?
 
 Yes.  However.  At the time of writing this, the project is not a legal
@@ -231,13 +231,13 @@ e.g. to work on a feature you crave.  If you desperately want to make a
 "no strings attached" donation, contact donations@rumpkernel.org.
 
 
-<a name=user-content-question-15></a>
+<a name=user-content-How_do_I_we_contribute_code_back_to_the_project></a>
 ### How do I/we contribute code back to the project?
 
 See the [contribution guidelines](http://rumpkernel.org/contrib.html).
 
 
-<a name=user-content-question-16></a>
+<a name=user-content-Can_you_suggest_some_projects></a>
 ### Can you suggest some projects?
 
 Suggesting a project is difficult, because unless you are scratching a
@@ -253,7 +253,7 @@ improvements here and there.  Before long, you will be swimming in
 projects.
 
 
-<a name=user-content-question-17></a>
+<a name=user-content-What_do_I_do_if_I_just_want_a_feature_without_the_money_to_hire_someone_or_time_skillset_etc__to_implement_it_myself></a>
 ### What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?
 
 File an issue report.  If it's a widely desired feature, someone will
