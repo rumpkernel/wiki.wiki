@@ -45,7 +45,16 @@ applied changes which all work towards a goal.
 Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?
 	_A_
 No.  The terms are distinct for the simple reason that they refer to
-different concepts.
+different concepts.  If you want to know more about the concepts
+revolving around rump kernels, see e.g.
+[here](http://wiki.rumpkernel.org/Repo#the-big-picture).
+
+	_Q_
+Where can I get a full and correct technical description of the concepts?
+	_A_
+See book.rumpkernel.org.  Notably, like books in general, it describes a
+snapshot of the world at the time of writing.  The fundamental concepts
+have not gone out of date, but the use cases and motivations have widened.
 
 	_Q_
 Why not simply use an operating system?
@@ -213,7 +222,8 @@ What do I do if I just want a feature without the money to hire someone
 or time/skillset/etc. to implement it myself?
 	_A_
 File an issue report.  If it's a widely desired feature, someone will
-most likely get around to implementing it eventually, and the chance of
-the implementation happening sooner will only increase if we are aware of
-users in need of said feature.  First and foremost we are a
-no-strings-attached free/open source project.
+most likely get around to implementing it eventually, and the chance
+of the implementation happening sooner will only increase if we are
+aware of users in need of said feature.  First and foremost we are
+a no-strings-attached free/open source project.  If nothing else, we
+guarantee that you get at least what you pay for ;-)
