@@ -15,6 +15,7 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 * [What problems do rump kernels solve?](#user-content-What_problems_do_rump_kernels_solve)
 * [What is the anykernel?](#user-content-What_is_the_anykernel)
 * [Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?](#user-content-Is_a_rump_kernel_the_same_as_an_anykernel_or_unikernel_exokernel__otherkernel)
+* [Where can I get a full and correct technical description of the concepts?](#user-content-Where_can_I_get_a_full_and_correct_technical_description_of_the_concepts)
 * [Why not simply use an operating system?](#user-content-Why_not_simply_use_an_operating_system)
 * [Why is there so much stress on the drivers being unmodified?](#user-content-Why_is_there_so_much_stress_on_the_drivers_being_unmodified)
 * [What is the Rumprun unikernel?](#user-content-What_is_the_Rumprun_unikernel)
@@ -78,7 +79,17 @@ applied changes which all work towards a goal.
 ### Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?
 
 No.  The terms are distinct for the simple reason that they refer to
-different concepts.
+different concepts.  If you want to know more about the concepts
+revolving around rump kernels, see e.g.
+[here](http://wiki.rumpkernel.org/Repo#the-big-picture).
+
+
+<a name=user-content-Where_can_I_get_a_full_and_correct_technical_description_of_the_concepts></a>
+### Where can I get a full and correct technical description of the concepts?
+
+See book.rumpkernel.org.  Notably, like books in general, it describes a
+snapshot of the world at the time of writing.  The fundamental concepts
+have not gone out of date, but the use cases and motivations have widened.
 
 
 <a name=user-content-Why_not_simply_use_an_operating_system></a>
@@ -257,7 +268,8 @@ projects.
 ### What do I do if I just want a feature without the money to hire someone or time/skillset/etc. to implement it myself?
 
 File an issue report.  If it's a widely desired feature, someone will
-most likely get around to implementing it eventually, and the chance of
-the implementation happening sooner will only increase if we are aware of
-users in need of said feature.  First and foremost we are a
-no-strings-attached free/open source project.
+most likely get around to implementing it eventually, and the chance
+of the implementation happening sooner will only increase if we are
+aware of users in need of said feature.  First and foremost we are
+a no-strings-attached free/open source project.  If nothing else, we
+guarantee that you get at least what you pay for ;-)
