@@ -192,9 +192,9 @@ use "rump kernel(s)", not "RUMP" (and not "rump" or "Rump" either).
 
 Yes.  The terms "rump kernel" and "anykernel" are concepts and are written
 in lowercase, just like for example "monolithic kernel" is.  In contrast,
-Rumprun is the proper name of our unikernel, and is written in uppercase,
+"Rumprun" is the proper name of our unikernel, and is written in uppercase,
 just like for example "Linux" is.  Beyond that, most things are written
-with lowercase, since it looks more "programmery" and doesn't require the
+with lowercase, since it looks more _programmery_ and doesn't require the
 effort of pressing the shift key (buildrump.sh, rumpctrl, drv-netif-foo,
 ...).
 
