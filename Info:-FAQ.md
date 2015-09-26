@@ -22,6 +22,7 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 * [What type of programs work on the Rumprun unikernel?](#user-content-What_type_of_programs_work_on_the_Rumprun_unikernel)
 * [If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?](#user-content-If_rump_kernels_are_a_framework_project__why_are_you_building_a_product_with_the_Rumprun_unikernel)
 * [What is RUMP?](#user-content-What_is_RUMP)
+* [Is there a logic to the use of lowercase and uppercase in the names?](#user-content-Is_there_a_logic_to_the_use_of_lowercase_and_uppercase_in_the_names)
 * [Are rump kernels multiprocessor-ready?](#user-content-Are_rump_kernels_multiprocessor_ready)
 * [Does a rump kernel support fork and exec?](#user-content-Does_a_rump_kernel_support_fork_and_exec)
 * [What sort of licenses are rump kernels and the Rumprun unikernel available under?](#user-content-What_sort_of_licenses_are_rump_kernels_and_the_Rumprun_unikernel_available_under)
@@ -184,6 +185,18 @@ really well.
 It is a early backronym that has not been used in any official context
 since early 2010.  All references to rump kernels in new material should
 use "rump kernel(s)", not "RUMP" (and not "rump" or "Rump" either).
+
+
+<a name=user-content-Is_there_a_logic_to_the_use_of_lowercase_and_uppercase_in_the_names></a>
+### Is there a logic to the use of lowercase and uppercase in the names?
+
+Yes.  The terms "rump kernel" and "anykernel" are concepts and are written
+in lowercase, just like for example "monolithic kernel" is.  In contrast,
+Rumprun is the proper name of our unikernel, and is written in uppercase,
+just like for example "Linux" is.  Beyond that, most things are written
+with lowercase, since it looks more "programmery" and doesn't require the
+effort of pressing the shift key (buildrump.sh, rumpctrl, drv-netif-foo,
+...).
 
 
 <a name=user-content-Are_rump_kernels_multiprocessor_ready></a>
