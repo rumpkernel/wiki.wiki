@@ -35,6 +35,7 @@ Major subsections on this page are:
 * [[Running|Repo:-rumprun#running]]
 * [[Platforms|Repo:-rumprun#platforms]]
 * [[Debugging|Repo:-rumprun#debugging]]
+* [[Experimental nature|Repo:-rumprun#experminetal-nature]]
 
 
 Building
@@ -197,3 +198,46 @@ Generally speaking, use `rumprun -D port` and `target remote:port` in
 `gdb`.
 
 More specifically speaking, this section is TODO.
+
+
+Experimental nature
+===================
+
+Many of the various pieces of the Rumprun tools are marked as
+"experimental".  What that means is that the interfaces are experimental,
+and may change in incompatible ways in the future.  We specifically
+do __not__ mean that things are not expected to work, just that they
+might not continue working the same way until we figure out acceptably
+easy usage.
+
+Below is a summary of the (non-)experimental natures of various bits:
+
+
+`build-rr.sh`
+-------------
+
+There is no way to specify a final installation directory (important for
+turning things into binary packages).  Fixing that will probably lead
+to some other changes, e.g. `app-tools` getting installed in `dest/bin`
+instead of being kept in `app-tools`.
+
+
+toolchain (`x86_64-rumprun-netbsd-foobar`)
+------------------------------------------
+
+Stable.
+
+
+`rumpbake`
+----------
+
+Mostly stable, the remaining open question is the structure of the config
+names (e.g. `hw_virtio`).
+
+
+`rumprun` (launch tool)
+-----------------------
+
+Whole approach might change completely.  Most likely, the `rumprun`
+tool will go away and the json file that is currently used internally
+will be the user-facing config file.
