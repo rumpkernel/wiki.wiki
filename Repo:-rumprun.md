@@ -234,6 +234,15 @@ rumpbake
 Mostly stable, the remaining open question is the structure of the config
 names (e.g. `hw_virtio`).
 
+A slightly related problem (though not exclusive to `rumpbake`) comes with
+to binary packages: `rumpbake` is a global name, but is always required
+to do a build.  So assuming we want to provide a binary Rumprun package
+both for i486-rumprun-netbsdelf and x86_64-rumprun-netbsd, there will
+be problems with conflicts assuming we want to install all the runnable
+scripts into `dest/bin`.  It is unsure if fixing the binary package
+issue will require rethinking `rumpbake` (and other offensive bits),
+or will it binary a packaging problem, or a bit of both.
+
 
 rumprun (launch tool)
 ---------------------
