@@ -213,8 +213,8 @@ easy usage.
 Below is a summary of the (non-)experimental natures of various bits:
 
 
-`build-rr.sh`
--------------
+build-rr.sh
+-----------
 
 There is no way to specify a final installation directory (important for
 turning things into binary packages).  Fixing that will probably lead
@@ -222,21 +222,21 @@ to some other changes, e.g. `app-tools` getting installed in `dest/bin`
 instead of being kept in `app-tools`.
 
 
-toolchain (`x86_64-rumprun-netbsd-foobar`)
+toolchain (arch-rumprun-netbsd-foo)
 ------------------------------------------
 
 Stable.
 
 
-`rumpbake`
-----------
+rumpbake
+--------
 
 Mostly stable, the remaining open question is the structure of the config
 names (e.g. `hw_virtio`).
 
 
-`rumprun` (launch tool)
------------------------
+rumprun (launch tool)
+---------------------
 
 Whole approach might change completely.  Most likely, the `rumprun`
 tool will go away and the json file that is currently used internally
