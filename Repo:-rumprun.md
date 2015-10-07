@@ -35,7 +35,7 @@ Major subsections on this page are:
 * [[Running|Repo:-rumprun#running]]
 * [[Platforms|Repo:-rumprun#platforms]]
 * [[Debugging|Repo:-rumprun#debugging]]
-* [[Experimental nature|Repo:-rumprun#experminetal-nature]]
+* [[Experimental nature|Repo:-rumprun#experimental-nature]]
 
 
 Building
