@@ -35,6 +35,8 @@ Major subsections on this page are:
 * [[Running|Repo:-rumprun#running]]
 * [[Platforms|Repo:-rumprun#platforms]]
 * [[Debugging|Repo:-rumprun#debugging]]
+* [[Logging|Repo:-rumprun#logging]]
+* [[Monitoring|Repo:-rumprun#monitoring]]
 * [[Experimental nature|Repo:-rumprun#experimental-nature]]
 
 
@@ -199,6 +201,15 @@ Generally speaking, use `rumprun -D port` and `target remote:port` in
 
 More specifically speaking, this section is TODO.
 
+Logging
+=======
+
+Remote syslog is the easiest approach if the service supports syslog. TODO: other options?
+
+Monitoring
+==========
+
+TODO
 
 Experimental nature
 ===================
