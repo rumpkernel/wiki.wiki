@@ -3,6 +3,8 @@ domain of similar or seemingly similar technologies.  The intent is to
 help readers familiar with other projects and products better understand
 rump kernels.
 
+You may also find our [[FAQ|Info: FAQ]] relevant.
+
 
 General-purpose operating systems (e.g. Linux, *BSD, Windows, ...)
 ---
