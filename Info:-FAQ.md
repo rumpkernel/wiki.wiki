@@ -21,6 +21,7 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 * [What is the Rumprun unikernel?](#user-content-What_is_the_Rumprun_unikernel)
 * [What type of programs work on the Rumprun unikernel?](#user-content-What_type_of_programs_work_on_the_Rumprun_unikernel)
 * [If rump kernels are a framework project, why are you building a product with the Rumprun unikernel?](#user-content-If_rump_kernels_are_a_framework_project__why_are_you_building_a_product_with_the_Rumprun_unikernel)
+* [Can you compare and contrast rump kernels with other generally related technologies?](#user-content-Can_you_compare_and_contrast_rump_kernels_with_other_generally_related_technologies)
 * [What is RUMP?](#user-content-What_is_RUMP)
 * [Is there a logic to the use of lowercase and uppercase in the names?](#user-content-Is_there_a_logic_to_the_use_of_lowercase_and_uppercase_in_the_names)
 * [Are rump kernels multiprocessor-ready?](#user-content-Are_rump_kernels_multiprocessor_ready)
@@ -177,6 +178,12 @@ applications "just worked", and furthermore there was demand for a
 unikernel which could run legacy applications out-of-the-box.  So,
 to be honest, building one was mostly an accident, but it worked out
 really well.
+
+
+<a name=user-content-Can_you_compare_and_contrast_rump_kernels_with_other_generally_related_technologies></a>
+### Can you compare and contrast rump kernels with other generally related technologies?
+
+Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/Info:-Comparison-of-rump-kernels-with-similar-technologies).
 
 
 <a name=user-content-What_is_RUMP></a>

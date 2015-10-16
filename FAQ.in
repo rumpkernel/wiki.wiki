@@ -139,6 +139,11 @@ to be honest, building one was mostly an accident, but it worked out
 really well.
 
 	_Q_
+Can you compare and contrast rump kernels with other generally related technologies?
+	_A_
+Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/Info:-Comparison-of-rump-kernels-with-similar-technologies).
+
+	_Q_
 What is RUMP?
 	_A_
 It is a early backronym that has not been used in any official context
