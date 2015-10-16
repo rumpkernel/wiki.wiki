@@ -29,36 +29,38 @@ or as virtual I/O devices.
 Rump kernels are not intended to function as hypervisors.
 
 
-Cloud operating systems (e.g. OSv)
+Unikernels
 ---
 
-Cloud operating systems provide support for running applications as
-guests on a hypervisor.  As opposed to running a general purpose OS,
-cloud operating systems omit operating system layers already provided
-by the hypervisor, e.g. application isolation.  The intent of this
-simplication is a software stack with better performance and less bloat.
+[Unikernels](https://en.wikipedia.org/wiki/Unikernel) are single address
+space systems which bundle up an application and a selection of system
+components relevant for that particular application into a single image.
+The lightweight image can then be run on the cloud or on hardware,
+depending on what driver components are available for that particular
+unikernel system.
 
-Rump kernels can be used to build custom cloud operating systems;
-a minimal one can be built from scratch in less than a week.  Most
-hypervisors are already supported.  Since rump kernels provide the
-standard drivers, POSIX system calls handlers and a libc, a good deal
-of existing applications will readily run on a custom cloud OS built on
-rump kernels.
+One approach for unikernel implementation is to use a single language
+such as Erlang, Haskell or OCaml and a clean-slate implementation of
+everything.  The other approach is for the unikernel to target software
+which runs on current operating systems (sometimes also referred to as
+"legacy" software in a unikernel context).
 
+The rump kernel project provides the [Rumprun
+unikernel](http://repo.rumpkernel.org/rumprun), which optionally supports
+a POSIX'y application interface and has been tested to run plenty of
+unmodified real world software such as web servers and databases (see
+[rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)).
+Over 99% of the code in the Rumprun stack is used unmodified from
+upstream, thereby providing high confidence that things will also work.
 
-Language-on-hypervisor (e.g. LING, previously known as Erlang-on-Xen)
----
-
-A variant of cloud operating systems, language runtimes running directly
-on hypervisors also aim to avoid the resource-hungry and slow-to-bootstrap
-general purpose operating system in the cloud software stack.
-
-Similar to rump kernel uses for constructing cloud OS's, the driver layer of rump kernels
-allows supporting language runtimes which would normally require a
-general purpose operating system.  Rump kernels provide enough of the
-POSIX interfaces for language runtimes to function.  For example, the
-LuaJIT interpreter was found to just work on rump kernels running on
-top of the Xen hypervisor.
+If you want to use a unikernel, which one to use?  If your application
+is written to work on a language-based unikernel, and additionally the
+unikernel supports the environment you want to deploy in, you should
+go for the specialized unikernel.  You will get benefits which are not
+possible to deliver on a more general platform.  On the other hand, if
+you want to run some arbitrary off-the-internet software as a unikernel,
+and do not feel like rewriting that software, you might find the software
+will just work on Rumprun.
 
 
 Docker
