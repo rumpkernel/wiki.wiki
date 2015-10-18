@@ -61,7 +61,7 @@ a lot of them, and they have to be "bug-compatible" with the real world.
 While writing drivers is straightforward, making them bug-compatible
 with reality is an insane undertaking.  Rump kernels solve this problem
 by giving you a plethora of real world compatible drivers which you
-can then use in whatever way to see fit without having to include the
+can then use in whatever way you see fit without having to include the
 baggage that an operating system would load you with.
 
 
