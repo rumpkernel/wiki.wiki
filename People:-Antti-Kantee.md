@@ -18,3 +18,4 @@ I work on many things.  The following is a sort of wishfully-thought short-term 
    + step 4: adjust Rumprun for platform/board model instead of just platform. _not done_
 * re-abstract sysproxy transport to allow for non-socket implementations [rump kernels]
 * fix all bugs [everywhere] \(might take a while)
+* create rump kernel mass storage drivers for ATA/IDE devices [Rumprun issue #24]
