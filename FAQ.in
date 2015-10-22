@@ -17,6 +17,15 @@ extra policy out makes a rump kernel lightweight and straightforward to
 integrate into any environment.
 
 	_Q_
+Why the name?
+	_A_
+If you look up "rump" in a dictionary, you'll find a definition which
+involves the group that is left over after a portion of the contents
+of a larger group have been removed -- the classic example is a rump
+parliament.  The attribute "rump" therefore establishes the relationship
+between just a kernel and a rump kernel.
+
+	_Q_
 What problems do rump kernels solve?
 	_A_
 Drivers are necessary for software to be able to interact.  For example,
@@ -147,8 +156,10 @@ Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/
 What is RUMP?
 	_A_
 It is a early backronym that has not been used in any official context
-since early 2010.  All references to rump kernels in new material should
-use "rump kernel(s)", not "RUMP" (and not "rump" or "Rump" either).
+since early 2010, don't use it.  "Rump kernel" shall be the name of the
+technology, and the name of the technology shall be "rump kernel".
+"RUMP" shalt thou not use, neither shalt thou use "rump", excepting that
+thou then proceed to "kernel".  "R.U.M.P." is right out!
 
 	_Q_
 Is there a logic to the use of lowercase and uppercase in the names?

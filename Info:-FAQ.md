@@ -12,6 +12,7 @@ to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
 # Questions (with links to answers)
 
 * [What is a rump kernel?](#user-content-What_is_a_rump_kernel)
+* [Why the name?](#user-content-Why_the_name)
 * [What problems do rump kernels solve?](#user-content-What_problems_do_rump_kernels_solve)
 * [What is the anykernel?](#user-content-What_is_the_anykernel)
 * [Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?](#user-content-Is_a_rump_kernel_the_same_as_an_anykernel_or_unikernel_exokernel__otherkernel)
@@ -50,6 +51,16 @@ extra policy out makes a rump kernel lightweight and straightforward to
 integrate into any environment.
 
 
+<a name=user-content-Why_the_name></a>
+### Why the name?
+
+If you look up "rump" in a dictionary, you'll find a definition which
+involves the group that is left over after a portion of the contents
+of a larger group have been removed -- the classic example is a rump
+parliament.  The attribute "rump" therefore establishes the relationship
+between just a kernel and a rump kernel.
+
+
 <a name=user-content-What_problems_do_rump_kernels_solve></a>
 ### What problems do rump kernels solve?
 
@@ -61,7 +72,7 @@ a lot of them, and they have to be "bug-compatible" with the real world.
 While writing drivers is straightforward, making them bug-compatible
 with reality is an insane undertaking.  Rump kernels solve this problem
 by giving you a plethora of real world compatible drivers which you
-can then use in whatever way you see fit without having to include the
+can then use in whatever way to see fit without having to include the
 baggage that an operating system would load you with.
 
 
@@ -190,8 +201,10 @@ Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/
 ### What is RUMP?
 
 It is a early backronym that has not been used in any official context
-since early 2010.  All references to rump kernels in new material should
-use "rump kernel(s)", not "RUMP" (and not "rump" or "Rump" either).
+since early 2010, don't use it.  "Rump kernel" shall be the name of the
+technology, and the name of the technology shall be "rump kernel".
+"RUMP" shalt thou not use, neither shalt thou use "rump", excepting that
+thou then proceed to "kernel".  "R.U.M.P." is right out!
 
 
 <a name=user-content-Is_there_a_logic_to_the_use_of_lowercase_and_uppercase_in_the_names></a>
