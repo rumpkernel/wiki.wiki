@@ -1,5 +1,8 @@
-I work on many things.  Some sort of wishfully-thought short-term TODO list:
+I work on many things.  The following is a sort of wishfully-thought short-term TODO list.  When an item is edited, it rises to the top, so you can see the approximate stall-factor of items depending on how far down the list they are.
 
+* fix build to support object directories and destdir [Rumprun, rumpctrl]
+   + hope to have Rumprun done in a few days
+   + no immediate plans for rumpctrl
 * fix _exit() to deal with threads [Rumprun]
 * unify the kernel and application memory pools [Rumprun] \(__progressing__)
    + step 1: introducing the "caller id" to allocators. _done_
@@ -13,6 +16,5 @@ I work on many things.  Some sort of wishfully-thought short-term TODO list:
    + step 2: support for ARM board I/O in Rumprun. _done_
    + step 3: appropriate I/O device components in upstream sources. _not done_
    + step 4: adjust Rumprun for platform/board model instead of just platform. _not done_
-* fix build to support object directories [Rumprun, rumpctrl]
 * re-abstract sysproxy transport to allow for non-socket implementations [rump kernels]
 * fix all bugs [everywhere] \(might take a while)
