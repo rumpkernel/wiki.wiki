@@ -69,8 +69,8 @@ regular PC.  If you bake in virtio driver, you can use your unikernel on the
 cloud.
 
 
-Building the component libraries
---------------------------------
+Building and installing the component libraries and tools
+---------------------------------------------------------
 
 Short version:
 
@@ -82,14 +82,15 @@ For example, if you want to build your unikernels for Xen, and are
 happy with using "cc" to do so, simply running `./build-rr.sh xen`
 will work.
 
-We do not build our own toolchain, and instead employ wrappers
-around the toolchain you supply to `build-rr.sh`.  Specifying `CC`
-becomes necessary when you want to build for a non-native machine
-architecture.  For example, assuming you are building on x86 and want to
-build for some ARM variant, you would supply something in the likes of
-`CC=arm-crosscompiler`.  Notably, the `CC` you supply at this stage will
-also be used for building the application layers of the Rumprun unikernel,
-assuming you follow the method described below.
+Rumprun does not build a toolchain, and instead we create wrappers
+around a toolchain you supply to `build-rr.sh`.  Specifying `CC`
+becomes necessary when you do not want to use `cc`, e.g. when you want to
+build for a non-native machine architecture.  For example, assuming you
+are building on x86 and want to build for some ARM variant, you would
+supply something in the likes of `CC=arm-crosscompiler`.  Notably,
+the `CC` you supply at this stage will also be used for building the
+application layers of the Rumprun unikernel, assuming you follow the
+method described below.
 
 You can also specify additional flags to the toolchain in the following
 way:
@@ -106,6 +107,13 @@ and you want to build 32bit binaries, you would use the following:
 ./build-rr.sh platform -- -F ACLFLAGS=-m32
 ```
 
+After the build, the components necessary for creating unikernels are
+installed into a destination directory hierarchy.  The root of the
+hierarchy is by default `./rumprun`, but you can change it with -d.
+Currently, we __do not recommend__ installing to a directory which you
+cannot remove with a simple `rm -rf`.  Putting `destdir/bin` into your
+shell's `$PATH` is recommended.
+
 
 Building application binaries
 -----------------------------
@@ -116,10 +124,6 @@ unikernels.  The process will vary from software package to software
 package due to different build methodologies, and we cannot give general
 instructions.  Cross-compile ready software should more or less build
 just as is.
-
-In the `app-tools` directory you will find the toolchain wrappers and some
-other helpful wrappers like one for `make` and `configure`.  Using them
-you can build cross-compile ready software in the normal fashion.
 
 For example, to compile a program consisting of a single C module
 for x86_64, use:
@@ -132,7 +136,13 @@ Assuming you have a more complex project and a cross-compile respecting
 Makefile for it, you can use:
 
 ```
-x86_64-rumprun-netbsd-make
+CC=x86_64-rumprun-netbsd-gcc make
+```
+
+Or for GNU autotools:
+
+```
+./configure --host=x86_64-rumprun-netbsd
 ```
 
 Simple, eh?
@@ -141,16 +151,16 @@ Simple, eh?
 Baking
 ------
 
-Baking is done using the `rumpbake` tool.  It takes the binary produced by
+Baking is done using the `rumprun-bake` tool.  It takes the binary produced by
 the compiler and produces a runnable image.  The mandatory parameters are the
 output image and target name.
 
 For example:
 ```
-rumpbake hw_virtio test.bin test
+rumprun-bake hw_virtio test.bin test
 ```
 
-Use `rumpbake list` to list the available targets.
+Use `rumprun-bake list` to list the available targets.
 
 
 Running
@@ -224,34 +234,25 @@ easy usage.
 Below is a summary of the (non-)experimental natures of various bits:
 
 
-build-rr.sh
------------
-
-There is no way to specify a final installation directory (important for
-turning things into binary packages).  Fixing that will probably lead
-to some other changes, e.g. `app-tools` getting installed in `dest/bin`
-instead of being kept in `app-tools`.
-
-
 toolchain (arch-rumprun-netbsd-foo)
 ------------------------------------------
 
 Stable.
 
 
-rumpbake
+rumprun-bake
 --------
 
 Mostly stable, the remaining open question is the structure of the config
 names (e.g. `hw_virtio`).
 
-A slightly related problem (though not exclusive to `rumpbake`) comes with
-to binary packages: `rumpbake` is a global name, but is always required
+A slightly related problem (though not exclusive to `rumprun-bake`) comes with
+to binary packages: `rumprun-bake` is a global name, but is always required
 to do a build.  So assuming we want to provide a binary Rumprun package
 both for i486-rumprun-netbsdelf and x86_64-rumprun-netbsd, there will
 be problems with conflicts assuming we want to install all the runnable
 scripts into `dest/bin`.  It is unsure if fixing the binary package
-issue will require rethinking `rumpbake` (and other offensive bits),
+issue will require rethinking `rumprun-bake` (and other offensive bits),
 or will it binary a packaging problem, or a bit of both.
 
 

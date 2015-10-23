@@ -34,9 +34,9 @@ Lucky us, everything needed to do a build is provided in a simple script, so we 
 
     ./build-rr.sh hw
 
-This will take a while as you are compiling both C and C++ code (you should see a lot of text streaming by your terminal). Once you are done (you will know because it says "build-rr ran successfully") you must add the path of app-tools to your user path. This can be done quickly by typing this in (if you use Bash):
+This will take a while as you are compiling both C and C++ code (you should see a lot of text streaming by your terminal). Once you are done (you will know because it says "build-rr ran successfully") you must add the path of tools to your user path. This can be done quickly by typing this in (if you use Bash):
 
-    export PATH=${PATH}:$(pwd)/app-tools
+    export PATH=${PATH}:$(pwd)/rumprun/bin
 
 Now that you have appended the directory where all your new tools are to your $PATH variable you can call those scripts from any directory. If you close the window you may lose this assignment. If you use a different terminal window do not expect to have this value assigned. [You can read more about $PATH here](http://stackoverflow.com/questions/7510249/path-environment-variable-in-linux).
 
@@ -53,7 +53,7 @@ Now that you have the toolchain installed, lets find a Rump unikernel that fits 
 
 
 
-Previously, you had added Rumprun's app-tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
+Previously, you had added Rumprun's tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
 
 Now that you have configured your package system, lets enter into nginx.
 
@@ -69,11 +69,11 @@ for 64bit x86:
 
 And that's created the Nginx part of the unikernel into `./bin/nginx`. We're almost ready, all that's left is to "bake" the image. Lets see what platforms you can bake for by using the command:
 
-    rumpbake list 
+    rumprun-bake list
 
 You will probably see `hw_virtio` which is the correct configuration to use when you are building for cloud deployment. Now we bake the unikernel into a bootable unikernel called "nginx.bin" (you can pick any name really):
 
-    rumpbake hw_virtio ./nginx.bin bin/nginx
+    rumprun-bake hw_virtio ./nginx.bin bin/nginx
 
 Lastly, we will boot the image and provide the config files by using QEMU (make sure it is installed) by running this command:
 
@@ -159,7 +159,7 @@ Just like a typical nginx install, `nginx.conf` needs to be configured for SSL, 
 
 This is enough to get you set up with a self-signed cert if you've researched "how to generate a self-signed certificate for nginx". If you want to use this in production you will want to consult the nginx manual for more options based on your needs to avoid certificate errors. Feel free to move the certificates to a different location if you wish.
 
-Once done, remove any build artifacts in `./build/`, re-run the `make` command and the previous rumpbake step. Finally, launch with rumprun and you will be serving the site on HTTPS.
+Once done, remove any build artifacts in `./build/`, re-run the `make` command and the previous rumprun-bake step. Finally, launch with rumprun and you will be serving the site on HTTPS.
 
 # 6. Go forth and be awesome
 

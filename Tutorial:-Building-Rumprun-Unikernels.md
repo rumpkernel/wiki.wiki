@@ -84,7 +84,7 @@ system.  Before we proceed to the next stage, let's put the toolchain
 into our path so that we can execute the compiler later:
 
 ```
-$ export PATH="${PATH}:$(pwd)/app-tools"
+$ export PATH="${PATH}:$(pwd)/rumprun/bin"
 ```
 
 
@@ -153,12 +153,11 @@ $ rumprun qemu helloer-rumprun
 !!! NOTE: rumprun is experimental. syntax may change in the future
 !!!
 
-rumprun: error: helloer-rumprun: not a rumprun unikernel (did you forget rumpbake?)
+[some error message]
 ```
 
-Ignoring the rather verbose warning about the syntax of the tool,
-we observe that no, we cannot run it.  But we got a clue:
-we need to _rumpbake_ the binary.
+We observe that no, we cannot run it.
+We need to _bake_ the binary.
 
 (the remainder of this tutorial will omit the verbose "X is experimental
 and may change" warnings from the quoted output)
@@ -174,11 +173,11 @@ With Rumprun there is no implicit kernel since everything is a single
 package running on top of a hypervisor or bare metal.  Therefore, we
 must explicitly specify the bits which would normally be determined by
 booting a system with a given kernel.  This specifying is done using
-the `rumpbake` command.  There are a number of reasons why `rumpbake`
+the `rumprun-bake` command.  There are a number of reasons why `rumprun-bake`
 is a separate command instead of being part of the compiler, but we
 will not go into those in this tutorial.
 
-To use rumpbake, we need to specify the kernel bits we want, the output
+To use rumprun-bake, we need to specify the kernel bits we want, the output
 binary and the input binary.  The kernel bits are a set of rump kernel
 components, and the "correct" set depends on what precisely you want to
 do with your application and where you want to run it.  For example, if
@@ -189,7 +188,7 @@ configuration which is more appropriate for cloud deployment, but lacks
 some components such as audio.  We will simply use "generic" here:
 
 ```
-$ rumpbake hw_generic helloer-rumprun.bin helloer-rumprun
+$ rumprun-bake hw_generic helloer-rumprun.bin helloer-rumprun
 ```
 
 That's it.  We can now run the binary.
@@ -294,7 +293,7 @@ $ make
 Now all that is left is baking and running:
 
 ```
-$ rumpbake hw_generic helloer-autoconf.bin helloer
+$ rumprun-bake hw_generic helloer-autoconf.bin helloer
 $ rumprun qemu -i helloer-autoconf.bin
 ```
 
@@ -324,20 +323,20 @@ $ ./helloer
 [...]
 ```
 
-Seems to work. We can now cross-compile it for Rumprun. Assuming the app-tools are in PATH, the only thing you need to specifiy to cmake is the toolchain file which is done through the CMAKE_TOOLCHAIN_FILE define. Like so:
+Seems to work. We can now cross-compile it for Rumprun. Assuming the tools are in PATH, the only thing you need to specify to cmake is the toolchain file which is done through the CMAKE_TOOLCHAIN_FILE define. Like so:
 
 ```
 $ cd ..
 $ mkdir rumprun_bld
 $ cd rumprun_bld
-$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/app-tools/x86_64-rumprun-netbsd-toolchain.cmake ..
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun/share/x86_64-rumprun-netbsd-toolchain.cmake ..
 $ make
 ```
 
 Now, bake and run:
 
 ```
-$ rumpbake hw_generic helloer.bin helloer
+$ rumprun-bake hw_generic helloer.bin helloer
 $ rumprun qemu -i helloer.bin
 ```
 
@@ -351,18 +350,18 @@ add_executable(${PROG} ${PROG}.c)
 if (RUMPRUN_PLATFORM)
     add_custom_command(TARGET ${PROG}
                 POST_BUILD
-                COMMAND rumpbake ${RUMPRUN_PLATFORM} ${PROG}.bin ${PROG}
+                COMMAND rumprun-bake ${RUMPRUN_PLATFORM} ${PROG}.bin ${PROG}
                 WORKING_DIRECTORY ${CMAKE_BINARY_DIR}
                 COMMENT "baking ${PROG}.bin for ${RUMPRUN_PLATFORM}")
 endif()
 ```
 
-On the host, you can build and run as before. For Rumprun cross-compilation, we need to pass RUMPRUN_PLATFORM set to one of the targets supported by rumpbake (`rumpbake list` should give a list of supported targets for baking):
+On the host, you can build and run as before. For Rumprun cross-compilation, we need to pass RUMPRUN_PLATFORM set to one of the targets supported by rumprun-bake (`rumprun-bake list` should give a list of supported targets for baking):
 
 ```
 $ mkdir rumprun_bld
 $ cd rumprun_bld
-$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/app-tools/x86_64-rumprun-netbsd-toolchain.cmake -DRUMPRUN_PLATFORM=hw_generic ..
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun/share/x86_64-rumprun-netbsd-toolchain.cmake -DRUMPRUN_PLATFORM=hw_generic ..
 $ make
 ```
 
