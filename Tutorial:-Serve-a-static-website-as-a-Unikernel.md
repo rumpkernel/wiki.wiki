@@ -57,7 +57,7 @@ Previously, you had added Rumprun's tools to your $PATH. If you look at it you w
 
 Now that you have configured your package system, lets enter into nginx.
 
-    `cd nginx`
+    cd nginx
 
 You will need to install a program called `genisoimage` onto your system to build an ISO file which can be used to load the image onto bare metal. If you're having a hard time finding the package: `genisoimage` is included in a package called `cdrkit` on many systems.
 

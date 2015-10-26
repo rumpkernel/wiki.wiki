@@ -374,7 +374,7 @@ Linking C executable helloer
 baking helloer.bin for hw_generic
 
 !!!
-!!! NOTE: rumpbake is experimental. syntax may change in the future
+!!! NOTE: rumprun-bake is experimental. syntax may change in the future
 !!!
 
 [100%] Built target helloer
