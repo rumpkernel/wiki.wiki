@@ -3,8 +3,8 @@
 These are _unofficial_ [Docker](https://www.docker.com/) images provided by me
 ([[Martin Lucina|People:-Martin-Lucina]]).  They are a work in progress, and
 the image names may change.  I'd appreciate feedback from folks who know more
-about Docker in improving these containers, please send it to the [[mailing
-list|Info: Community]] or directly to me at <mato@rumpkernel.org>.
+about Docker in improving these containers, please send it to the
+[[mailing list|Info: Community]] or directly to me at <mato@rumpkernel.org>.
 
 ## Usage
 
