@@ -15,6 +15,7 @@ A simple way to get an ELF cross-compiler for OSX is to build the tools from the
 $ mkdir netbsd
 $ cd netbsd
 $ curl -OOOO http://ftp.netbsd.org/pub/NetBSD/NetBSD-7.0/source/sets/{share,gnu,sys,}src.tgz
+$ for file in *.tgz; do tar -xzf $file; done
 $ cd usr/src
 $ ./build.sh -U -T elftools.x86_64 -m amd64 tools
 [... much compiling ...]
