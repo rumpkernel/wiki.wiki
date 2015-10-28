@@ -7,7 +7,7 @@ The built in tools in OS X are not able to build the Rumprun platform, because t
 
 The rest of this page details option 2.
 
-## Build an ELF cross compiler
+## Build an ELF cross-compiler
 
 A simple way to get an ELF cross-compiler for OS X is to build the tools from the NetBSD sources using `build.sh`:
 
