@@ -22,3 +22,15 @@ These are _unofficial_ images provided by me (Martin Lucina).  They are a work
 in progress, and the image names may change. I'd appreciate feedback from folks
 who know more about Docker in improving these containers, please send it to the
 [[mailing list|Info: Community]].
+
+The images are automatically rebuilt and pushed by Docker Hub when all of the
+following are true:
+
+1. Changes are committed to the `rumpkernel/rumprun` repository OR the
+   `mato/rumprun-docker-builds-repository` OR the official `debian:latest`
+   Docker image.
+2. The resulting toolchain builds and can successfully compile and bake a
+   "Hello, World" program.
+
+This will be improved in future to run the same tests as the regular Travis CI
+build for rumprun.
