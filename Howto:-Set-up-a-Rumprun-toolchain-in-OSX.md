@@ -37,6 +37,6 @@ You can now tell `build-rr.sh` to use the above compiler and tools by setting th
 env CC=x86_64--netbsd-gcc ./build-rr.sh hw
 ```
 
-At this point you should be able to eg. continue the [[Rumprun unikernel tutorial|Tutorial:-Building-Rumprun-Unikernels]] as per the instructions.
+At this point you should be able to eg. continue the [[Rumprun unikernel tutorial|Tutorial:-Building-Rumprun-Unikernels]] as per the instructions. You'll need to set the `$READELF` variable to use `rumprun` or `rumprun-bake` 
 
 See [[Cross compiling|Howto:-Cross-compiling]]
