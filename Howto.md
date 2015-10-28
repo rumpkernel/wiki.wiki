@@ -10,6 +10,8 @@ Documentation for specific issues:
 - [[Cross compiling|Howto:-Cross-compiling]]
 - [[Networking with if_virt|Howto:-Networking-with-if_virt]]
 - [[Profiling the TCP IP stack with LTTng|Howto:-Profiling-the-TCP-IP-stack-with-LTTng]]
+- [[Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]]
+- [[Using prebuilt Rumprun toolchains with Docker|Howto:-Using-prebuilt-Rumprun-toolchains-with-Docker]]
 - [[building for Android|Howto:-building-for-Android]]
 - [[configure ipv6 networking|Howto:-configure-ipv6-networking]]
 - [[configure the npf packet filter|Howto:-configure-the-npf-packet-filter]]
