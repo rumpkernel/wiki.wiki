@@ -1,11 +1,19 @@
-Automated builds of the rumprun toolchain are available as
-[Docker](https://www.docker.com/) containers, based on a minimal Debian stable
-image. They are built using the Docker Hub automated build facility, and the
-Dockerfiles can be found in this repository:
-https://github.com/mato/rumprun-docker-builds
+## Disclaimer
 
-To use these toolchains, assuming you have Docker
-[installed](http://docs.docker.com/mac/started/), all you need to do is:
+These are _unofficial_ [Docker](https://www.docker.com/) images provided by me
+(Martin Lucina).  They are a work in progress, and the image names may change.
+I'd appreciate feedback from folks who know more about Docker in improving
+these containers, please send it to the [[mailing list|Info: Community]] or
+directly to me at <mato@rumpkernel.org>.
+
+## Usage
+
+The images should work anywhere Docker does, i.e. on
+[Linux](http://docs.docker.com/linux/started/),
+[Mac](http://docs.docker.com/mac/started/) or
+[Windows](http://docs.docker.com/windows/started/).
+
+To use one of the toolchains, all you need to do is:
 
     $ docker run -ti mato/rumprun-toolchain-hw-x86_64
 
@@ -18,12 +26,12 @@ and build the toolchain.
 You can find the full list of available toolchains at:
 https://hub.docker.com/u/mato/
 
-These are _unofficial_ images provided by me (Martin Lucina).  They are a work
-in progress, and the image names may change. I'd appreciate feedback from folks
-who know more about Docker in improving these containers, please send it to the
-[[mailing list|Info: Community]].
+## Technical details
 
-The images are automatically rebuilt and pushed by Docker Hub when all of the
+The images are fully automated builds, using the Dockerfiles in my Github
+repository: https://github.com/mato/rumprun-docker-builds
+
+They are automatically rebuilt and pushed by Docker Hub when all of the
 following are true:
 
 1. Changes are committed to the `rumpkernel/rumprun` repository OR the
