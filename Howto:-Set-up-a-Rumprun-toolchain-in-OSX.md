@@ -2,7 +2,7 @@
 
 The built in tools in OSX are not able to build the Rumprun platform, because they generate executables in the Mach-O format. So to obtain a Rumprun toolchain in OSX we have 2 options:
 
-- Use a [[prebuilt toolchain|Howto:-Using-prebuilt-Rumprun-toolchains-with-Docker]] in Docker as detailed here.
+- Use a [[prebuilt toolchain|Howto:-Using-prebuilt-Rumprun-toolchains-with-Docker]] in Docker.
 - Build a compatible compiler in OSX and then build Rumprun using that compiler.
 
 The rest of this page details option 2.
