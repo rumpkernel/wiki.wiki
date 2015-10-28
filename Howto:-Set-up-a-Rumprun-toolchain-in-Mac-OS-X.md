@@ -1,15 +1,15 @@
 # Overview
 
-The built in tools in OSX are not able to build the Rumprun platform, because they generate executables in the Mach-O format. So to obtain a Rumprun toolchain in OSX we have 2 options:
+The built in tools in OS X are not able to build the Rumprun platform, because they generate executables in the Mach-O format. So to obtain a Rumprun toolchain in OS X we have 2 options:
 
 - Use a [[prebuilt toolchain|Howto:-Using-prebuilt-Rumprun-toolchains-with-Docker]] in Docker.
-- Build a compatible compiler in OSX and then build Rumprun using that compiler.
+- Build a compatible compiler in OS X and then build Rumprun using that compiler.
 
 The rest of this page details option 2.
 
 ## Build an ELF cross compiler
 
-A simple way to get an ELF cross-compiler for OSX is to build the tools from the NetBSD sources using `build.sh`:
+A simple way to get an ELF cross-compiler for OS X is to build the tools from the NetBSD sources using `build.sh`:
 
 ```
 $ mkdir netbsd
