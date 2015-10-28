@@ -21,4 +21,4 @@ https://hub.docker.com/u/mato/
 These are _unofficial_ images provided by me (Martin Lucina).  They are a work
 in progress, and the image names may change. I'd appreciate feedback from folks
 who know more about Docker in improving these containers, please send it to the
-[mailing list][Info: Community].
+[mailing list|Info: Community].
