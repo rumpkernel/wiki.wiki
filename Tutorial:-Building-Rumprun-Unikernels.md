@@ -64,7 +64,7 @@ how it can be set.  (NOTE: if are not on OS X, you can skip the rest of
 this paragraph.  If you are on OS X, you need to obtain an ELF cross
 compiler which you specify to the process.  The host compiler is not
 usable because it generates the Mach-O object format instead of ELF.
-TODO: insert simplest way to install an ELF compiler on OS X.)
+See [[Howto: Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]])
 
 ```
 $ git clone http://repo.rumpkernel.org/rumprun
