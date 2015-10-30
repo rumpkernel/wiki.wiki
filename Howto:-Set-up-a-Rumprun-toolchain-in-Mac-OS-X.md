@@ -28,14 +28,14 @@ This should result in a toolchain being available in `elftools.x86_64/bin`.
 Add the toolchain you built above to your `$PATH`. While we're here we'll also set the location of the `readelf` command, as we'll need that later:
 
 ```
-export PATH=$PWD/elftools.x86_64/bin:$PATH
-export READELF=$PWD/elftools.x86_64/bin/x86_64--netbsd-readelf
+$ export PATH=$PWD/elftools.x86_64/bin:$PATH
+$ export READELF=$PWD/elftools.x86_64/bin/x86_64--netbsd-readelf
 ```
 
 You can now tell `build-rr.sh` to use the above compiler and tools by setting the `$CC` variable.
 
 ```
-env CC=x86_64--netbsd-gcc ./build-rr.sh hw
+$ env CC=x86_64--netbsd-gcc ./build-rr.sh hw
 ```
 
 At this point you should be able to eg. continue the [[Rumprun unikernel tutorial|Tutorial:-Building-Rumprun-Unikernels]] as per the instructions. You'll need to set the `$READELF` variable to use `rumprun` or `rumprun-bake`.
