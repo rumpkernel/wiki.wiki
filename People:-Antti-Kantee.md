@@ -1,7 +1,7 @@
 I work on many things.  The following is a sort of wishfully-thought short-term TODO list.  When an item is edited, it rises to the top, so you can see the approximate stall-factor of items depending on how far down the list they are.
 
 * fix build to support object directories and destdir [Rumprun, rumpctrl]
-   + hope to have Rumprun done in a few days
+   + Rumprun now allows destdir for all platforms and 100% objdir builds for hw
    + no immediate plans for rumpctrl
 * fix _exit() to deal with threads [Rumprun]
 * unify the kernel and application memory pools [Rumprun] \(__progressing__)
