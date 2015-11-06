@@ -24,7 +24,7 @@
 
 ### Short-term
 - (*done*) ~~KVM pvclock support for rumprun.~~
-- (*in progress*) Docker builds of rumprun toolchain and rumprun-packages, to serve both as CI (using Docker Hub automated builds) and as one-click "get started with the toolchain" packages for Mac users.
+- (*done*) ~~Docker builds of rumprun toolchain and rumprun-packages, to serve both as CI (using Docker Hub automated builds) and as one-click "get started with the toolchain" packages for Mac users.~~
   - Wanted to base these off Alpine Linux as the images are tiny, however rumprun is currently broken on musl toolchains due to issues with libssp, so using Debian as a base for now.
 - Mirage/Rump integration:
   - Document changes I made, so that @mort can look at upstreaming some of the OCaml-specific stuff.
@@ -54,7 +54,7 @@
   - Implement NetBSD kernel-space frontend (for rumprun, as PF_VCHAN).
   - Implement Xen (hypervisor) and Xenstore (negotiation) backend.
   - Implement NetBSD kernel-space PF_UNIX to PF_VCHAN shim.
-- Port the virtio-scsi driver from FreeBSD.
+- (*done by @anttikantee/upstream*) ~~Port the virtio-scsi driver from FreeBSD.~~
   - Needed for GCE support, among others.
 - UEFI boot for rumprun.
   - Needed for Azure, should be able to prototype this on the Intel Galileo board.
@@ -64,7 +64,7 @@
   - "Drop privileges" hypercall discussed with Andy Cooper at the Xen summit, he liked it.
 - Fully integrated and tested ARM port to a suitable set of targets (e.g. RPI2, Cubieboard).
 - Support for building the rumprun toolchain natively on OSX:
-  - Using a gcc ELF toolchain (should be easy).
+  - (*done by @mattg*) ~~Using a gcc ELF toolchain (should be easy).~~
   - Using the native Xcode/clang Mach-O toolchain (*hard*).
 - Figure out how to use the NetBSD drivers for Xen {blkfront, netfront, xenbus}, instead of the Mini-OS ones which are crap and unmaintained.
   - Implies full PVH support for Xen.
