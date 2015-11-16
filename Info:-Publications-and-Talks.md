@@ -46,6 +46,10 @@ Articles and publications
 Talks
 -----
 
+- __TCP/IP Offload to Minion Cores using Rump Kernels__ [[video](https://www.youtube.com/watch?v=Gt02N5ualXo), [slides](https://gandro.github.io/public/orconf/minionrump.pdf)]
+  + _Sebastian Wicki_
+  + ORConf 2015
+  + general introduction to rump kernels and their use in a Summer of Code project
 - __Deploying Real-World Software Today as Unikernels on Xen with Rumprun__ [[video](https://www.youtube.com/watch?v=2v-ItlQ324I)]
   + _Martin Lucina_
   + Xen Project Developer Summit, 2015
