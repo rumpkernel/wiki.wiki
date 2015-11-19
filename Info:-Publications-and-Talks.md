@@ -26,6 +26,10 @@ Articles and publications
   + _Antti Kantee_
   + AsiaBSDCon 2010
   +  describes device drivers and USB
+- __Ultralight Kernel Virtualization with Runnable Userspace Meta Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2009.pdf)] <a name=user-content-paper-2009></a>
+  + _Antti Kantee_
+  + October 2009 manuscript, submitted to EuroSys'10 (rejected).  Earlier double-blind revision submitted to SOSP'09 (rejected).  Partially rewritten version submitted to OSDI'10 (rejected).  Parts were used in http://book.rumpkernel.org/
+  + Most of the core ideas of rump kernels had been figured out.  Terminology was still wavering.  Also, it was not completely clear at this point what are the good choices for making existing applications use rump kernels.
 - __Fs-utils: File Systems Access Tools for Userland__ [[paper](http://www.ukuug.org/events/eurobsdcon2009/papers/ebc09_fs-utils.pdf)]
   + _Arnaud Ysmal, Antti Kantee_
   + EuroBSDCon 2009
@@ -42,10 +46,10 @@ Articles and publications
   + _Antti Kantee_
   + AsiaBSDCon 2009
   + networking with rump kernels
-- __Kernel File Systems as Userspace Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2007.pdf)] <a name=user-content-rumpkernel-2007></a>
+- __Kernel File Systems as Userspace Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2007.pdf)] <a name=user-content-paper-2007></a>
   + _Antti Kantee_
-  + Unpublished manuscript from September 2007
-  + mostly for historical curiosity, was written three months after work on rump kernels started
+  + September 2007 manuscript, submitted to EuroSys'08 (rejected).  Later revisions submitted to USENIX ATC'08, FAST'09 and EuroSys'09 (rejected).  Accepted to USENIX ATC'09.
+  + Mostly for historical curiosity, linked version was written three months after work on rump kernels started.  Compare to the USENIX one linked above to see how things developed.
 
 Talks
 -----
