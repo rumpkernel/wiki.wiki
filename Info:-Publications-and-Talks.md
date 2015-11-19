@@ -42,8 +42,7 @@ Articles and publications
   + _Antti Kantee_
   + AsiaBSDCon 2009
   + networking with rump kernels
-<a name=user-content-rumpkernel-2007></a>
-- __Kernel File Systems as Userspace Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2007.pdf)]
+- __Kernel File Systems as Userspace Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2007.pdf)] <a name=user-content-rumpkernel-2007></a>
   + _Antti Kantee_
   + Unpublished manuscript from September 2007
   + mostly for historical curiosity, was written three months after work on rump kernels started
