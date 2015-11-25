@@ -75,7 +75,9 @@ platform emulating a full OS, typically realized by using containers
 
 Rump kernels could be used as the technology enabling application
 virtualization under a Docker-like management suite.  Building such
-a toolset has not yet been undertaken, to the best of our knowledge.
+a toolset has not yet been undertaken, to the best of our knowledge. 
+See [unikernels meet docker](http://unikernel.org/blog/2015/unikernels-meet-docker/) for a first approach. 
+
 Unlike Docker, application bundles constructed of rump kernels do not
 depend on a full OS installation, and can be shipped as self-contained
 megabyte-sized images.  Since a rump kernel image includes less code
