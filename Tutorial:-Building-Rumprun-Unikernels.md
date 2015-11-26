@@ -293,7 +293,7 @@ $ make
 Now all that is left is baking and running:
 
 ```
-$ rumprun-bake hw_generic helloer-autoconf.bin helloer
+$ rumprun-bake hw_generic helloer-autoconf.bin helloer-rumprun
 $ rumprun qemu -i helloer-autoconf.bin
 ```
 
