@@ -11,6 +11,10 @@ The rest of this page details option 2.
 
 ## Build an ELF cross-compiler
 
+### With NetBSD and `build.sh`
+
+**Warning:** since NetBSD 7.0 ships with ld 2.23 instead of the required ld 2.25, this method should be avoided for now. PLease build the toolchain manually
+
 A simple way to get an ELF cross-compiler for OS X is to build the tools from the NetBSD sources using `build.sh`:
 
 ```
@@ -25,7 +29,7 @@ $ ./build.sh -U -T elftools.x86_64 -m amd64 tools
 
 This should result in a toolchain being available in `elftools.x86_64/bin`.
 
-## Build Rumprun
+#### Build Rumprun
 
 Add the toolchain you built above to your `$PATH`. While we're here we'll also set the location of the `readelf` command, as we'll need that later:
 
@@ -39,5 +43,65 @@ You can now tell `build-rr.sh` to use the above compiler and tools by setting th
 ```
 $ env CC=x86_64--netbsd-gcc ./build-rr.sh hw
 ```
+
+### Manually
+
+To build the toolchain, you mainly need to compile binutils and gcc:
+
+```
+# we need a proper GCC to build another one
+brew install gcc
+
+# the directory for the generated files
+mkdir toolchain
+
+#required environment variables
+export PREFIX=$PWD/toolchain
+export TARGET=x86_64-netbsd
+export CC=/usr/local/bin/gcc-5
+export CXX=/usr/local/bin/g++-5
+export LD=/usr/local/bin/gcc-5
+export CFLAGS=-Wno-error=deprecated-declarations
+
+# Download and build binutils
+
+curl -O http://ftp.gnu.org/gnu/binutils/binutils-2.25.tar.gz
+tar xvf binutils-2.25.tar.gz 
+cd binutils-2.25
+./configure --prefix=$PREFIX --target=$TARGET --disable-nls
+make
+make install
+
+cd ..
+
+# Download and build GCC
+
+curl -O http://ftp.gnu.org/gnu/gcc/gcc-5.1.0/gcc-5.1.0.tar.gz
+tar xvzf gcc-5.1.0.tar.gz 
+cd gcc-5.1.0
+./configure --prefix=$PREFIX --target=$TARGET --disable-nls --enable-languages=c --without-headers
+make all-gcc
+make install-gcc
+
+# Delete the content of CFLAGS, or it will break Rumprun compilation
+export CFLAGS=
+```
+
+#### Build Rumprun
+
+Then, add the toolchain to the path:
+
+```
+export PATH=$PREFIX/bin:$PATH
+export READELF=$PREFIX/bin/x86_64-netbsd-readelf
+```
+
+You can now tell `build-rr.sh` to use the above compiler and tools by setting the `$CC` variable.
+
+```
+$ env CC=x86_64-netbsd-gcc ./build-rr.sh hw
+```
+
+## Conclusion
 
 At this point you should be able to eg. continue the [[Rumprun unikernel tutorial|Tutorial:-Building-Rumprun-Unikernels]] as per the instructions. You'll need to set the `$READELF` variable to use `rumprun` or `rumprun-bake`.
