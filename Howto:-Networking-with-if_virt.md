@@ -44,3 +44,13 @@ DragonFly is almost the same as NetBSD.  The difference is that there is no brco
 * `ifconfig bridge0 create`
 * `ifconfig bridge0 addm eth0 addm tap0`
 * `ifconfig bridge0 up`
+
+## Mac OS X
+
+Tap networking does not come as standard with OS X, so we need to install the third party software http://tuntaposx.sourceforge.net/. The following steps are known to work with El Capitan:
+
+* Install tuntaposx from http://tuntaposx.sourceforge.net/ (or homebrew?)
+* Add yourself the the wheel group:
+  * `sudo dseditgroup -o edit -a $USER -t user wheel`
+
+`tuntaposx` does not allow create interfaces with eg. `ifconfig`, the idea is that interfaces only get created when a program opens the corresponding `/dev/tapX` device. ([see](http://sourceforge.net/p/tuntaposx/mailman/message/30457237/)) So once you've started your rumprun unikernel, you should be able to assign it an IP and subnet mask with eg. `sudo ifconfig tap0 inet 10.0.120.100/24`
