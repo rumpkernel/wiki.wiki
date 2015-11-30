@@ -46,6 +46,10 @@ Articles and publications
   + _Antti Kantee_
   + AsiaBSDCon 2009
   + networking with rump kernels
+- __Systems for the Real World__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-positionpaper-2007.pdf), UNPUBLISHED] <a name=user-content-positionpaper-2007></a>
+  + _Antti Kantee_
+  + December 2007 short position paper / research statement
+  + Another one for the "historical interest" bin.  The thing to note is the attitude towards architecture.  Some of the currently popular use cases for rump kernels, such as the Rumprun unikernel, were not goals back then, but later were trivial to realize due to the attention to architecture.
 - __Kernel File Systems as Userspace Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2007.pdf), UNPUBLISHED] <a name=user-content-paper-2007></a>
   + _Antti Kantee_
   + September 2007 manuscript, submitted to EuroSys'08 (rejected).  Later revisions submitted to USENIX ATC'08, FAST'09 and EuroSys'09 (rejected).  Accepted to USENIX ATC'09.
