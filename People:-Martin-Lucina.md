@@ -27,20 +27,19 @@
 - (*done*) ~~Docker builds of rumprun toolchain and rumprun-packages, to serve both as CI (using Docker Hub automated builds) and as one-click "get started with the toolchain" packages for Mac users.~~
   - Wanted to base these off Alpine Linux as the images are tiny, however rumprun is currently broken on musl toolchains due to issues with libssp, so using Debian as a base for now.
 - Mirage/Rump integration:
-  - Document changes I made, so that @mort can look at upstreaming some of the OCaml-specific stuff.
+  - (*done*, see mirage/mirage#479) ~~Document changes I made, so that @mort can look at upstreaming some of the OCaml-specific stuff.~~
+- (*in progress*) Nail down the rumprun-launch debate and rumprun unikernel configuration specification.
+- (*in progress*) Work on tools to manage and launch rumprun unikernels as Docker containers, based on the experience from the DCEU2015 demo (https://github.com/Unikernel-Systems/DockerConEU2015-demo)
 - Write a code generator to take the rumprun JSON config and output a C module that can be linked directly into a unikernel.
   - If this is to be merged upstream, requires refactoring the librumprun_base rumprun_boot(), rumprun_config() and related interfaces.
-  - However, I will do a PoC first.
 - (*in progress*) Diskless ("baked-in filesystem") support for rumprun.
   - This will help rumprun-on-jitsu, among other things. It's also a workaround for e.g. GCE until we have virtio-scsi.
 - Mirage/Rump integration:
-  - Work out how to do the rumprun (C) side of interfacing the direct TCP stack. @mort will work out the Mirage (OCaml) side.
+  - (*postponed*) Documented in mirage/mirage-tcpip#180. ~~Work out how to do the rumprun (C) side of interfacing the direct TCP stack. @mort will work out the Mirage (OCaml) side.~~
   - Continue working with @mort and other OCaml folks on improving the port.
-  - Blog post?
-- Experiment with using OPAM as a package manager for rumprun.
 
 ### Medium-term
-- Collaborate with @yallop and other OCaml folks on unifying the configuration spec for Mirage and rumprun, if it makes sense (and if my code generation-based solution gets upstreamed).
+- Collaborate with Mirage (and other unikernels?) on unifying the configuration spec.
 - (*undecided*) "autoconfiguration" for rumprun unikernels.
   - Goal: I want to be able to take the same unikernel image which I run locally on my laptop via $HYPERVISOR and deploy it on AWS/GCE/Azure/elsewhere. Scope is only for the simple "80% case", if you want to customize anything then you will need to use manual or JSON configuration anyway.
   - Goal: Simple deployment for newbie users.
