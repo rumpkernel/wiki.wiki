@@ -81,7 +81,7 @@ You can set `$RUMP_SERVER` manually to the URL you specified when you ran the se
 ```
 $ . rumpctrl/rumpctrl.sh
 rumpctrl (NULL)$ export RUMP_SERVER=unix:///tmp/rumpctrlsock
-rumpctrl (unix:///tmp/rumpctrlsock)$ $ sysctl -w kern.hostname=look_at_them_run
+rumpctrl (unix:///tmp/rumpctrlsock)$ sysctl -w kern.hostname=look_at_them_run
 kern.hostname: rump-12224.watou -> look_at_them_run
 rumpctrl (unix:///tmp/rumpctrlsock)$ sysctl kern.hostname
 kern.hostname = look_at_them_run
