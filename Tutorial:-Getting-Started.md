@@ -74,7 +74,7 @@ If you followed the above build process, you will have a rump kernel server avai
 $ ./buildrump.sh/rump/bin/rump_server unix:///tmp/rumpctrlsock
 ```
 
-Ok, um, where did it go?  By default, a `rump_server` will background itself, and that is what happened here.  You can check that the server is running with `ps`.  You can even kill it with `kill`.  However, we will show a more civilized for the kill in a while.
+Ok, um, where did it go?  By default, a `rump_server` will background itself, and that is what happened here.  You can check that the server is running with `ps`.  You can even kill it with `kill`.  However, we will show a more civilized command for the kill in a while.
 
 You can set `$RUMP_SERVER` manually to the URL you specified when you ran the server.  There is also a bash script, when if sourced, sets the prompt so that the value of `$RUMP_SERVER` is visible.  That will help keep track of which rump kernel server the commands are being sent to.  The script also sets `$PATH` so that the `bin` directory containing the applications build by rumpctrl is first.  Let's give it a spin.
 
