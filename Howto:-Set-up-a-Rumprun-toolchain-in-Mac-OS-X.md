@@ -79,6 +79,7 @@ cd ..
 curl -O http://ftp.gnu.org/gnu/gcc/gcc-5.1.0/gcc-5.1.0.tar.gz
 tar xvzf gcc-5.1.0.tar.gz 
 cd gcc-5.1.0
+./contrib/download_prerequisites
 ./configure --prefix=$PREFIX --target=$TARGET --disable-nls --enable-languages=c --without-headers
 make all-gcc
 make install-gcc
