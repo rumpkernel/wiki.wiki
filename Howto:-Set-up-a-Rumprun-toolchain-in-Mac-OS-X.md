@@ -84,8 +84,10 @@ cd gcc-5.1.0
 make all-gcc
 make install-gcc
 
-# Delete the content of CFLAGS, or it will break Rumprun compilation
+# Delete the content of env variables, or it will break Rumprun compilation
 export CFLAGS=
+export CXX=
+export LD=
 ```
 
 #### Build Rumprun
