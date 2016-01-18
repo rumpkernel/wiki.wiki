@@ -62,7 +62,7 @@ Talks
   + _Sebastian Wicki_
   + ORConf 2015
   + general introduction to rump kernels and their use in a Summer of Code project
-- __Deploying Real-World Software Today as Unikernels on Xen with Rumprun__ [[video](https://www.youtube.com/watch?v=2v-ItlQ324I)]
+- __Deploying Real-World Software Today as Unikernels on Xen with Rumprun__ [[video](https://www.youtube.com/watch?v=2v-ItlQ324I), [slides](https://lucina.net/files/rumprun-xpds2015.pdf)]
   + _Martin Lucina_
   + Xen Project Developer Summit, 2015
   + demonstrates deploying a full RAMP stack (Nginx, MySQL, PHP) with Rumprun on Xen
