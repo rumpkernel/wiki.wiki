@@ -8,7 +8,7 @@ The page is divided into following subsections:
 * [[Blog posts|Info:-Publications-and-talks#blog-posts]].
 
 When adding new entries, try to remain consistent with the existing entries in the relevant
-subsection.  Use reverse chronological sort within subsections.
+subsection.  A date (Year or Month+Year) is required for all entries.  Use reverse chronological sort within subsections.
 
 Articles and publications
 -------------------------
