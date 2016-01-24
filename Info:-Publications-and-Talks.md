@@ -90,7 +90,9 @@ Talks
   + _Antti Kantee_
   + FOSDEM 2013 Operating Systems track
   + general overview, demonstrates rump kernels running on Windows and in Firefox
-
+- __Running go on RumpRun or famous computer scientists you should know__(https://speakerdeck.com/eyberg/running-go-on-rumprun)[slidedeck]
+  + _Ian Eyberg_
+  
 Theses
 ------
 - __User space approach to audio device driving on UNIX-like systems__ [[pdf](http://upcommons.upc.edu/pfc/bitstream/2099.1/25316/1/104462.pdf)]
