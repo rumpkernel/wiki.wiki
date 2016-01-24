@@ -4,13 +4,13 @@ This tutorial will cover the following topics:
 
 * Building a Python environment containing the Flask module
 * Setting up networking for communication
-* Including the Python environment in your Unikernel
+* Including the Python environment in your unikernel
 
 For this tutorial you will need to know the locations of a few files. To make things easier, begin in the *rumprun-packages/python3/examples/* directory. Make sure you have a properly build the Python package, and have verified the example from the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) works. If you begin in this directory, the code snippets will be easy to copy and paste.
 
 ### Building the environment
 
-Building the Python environment is fairly straight forward. You will need to create a [Python Virtual Environment](https://docs.python.org/3/library/venv.html) running the same version of Python as your Unikernel (probably 3.5.1). Activate this environment and use pip to install any packages you require. For this tutorial, the only package we need is Flask.
+Building the Python environment is fairly straight forward. You will need to create a [Python Virtual Environment](https://docs.python.org/3/library/venv.html) running the same version of Python as your unikernel (probably 3.5.1). Activate this environment and use pip to install any packages you require. For this tutorial, the only package we need is Flask.
 
 ```bash
 # Make sure you are in the python3/examples directory
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     app.run(host='0.0.0.0')
 ```
 
-To include all your requirements in the Unikernel, you will need to generate an ISO containing the installed packages and the main module. This ISO will be mounted inside the Unikernel (just the same as package readme).
+To include all your requirements in the unikernel, you will need to generate an ISO containing the installed packages and the main module. This ISO will be mounted inside the unikernel (just the same as package readme).
 
 ```bash
 genisoimage -r -o tutorialenv.iso flask_main.py tutorial-env/lib/python3.5/site-packages
@@ -44,7 +44,7 @@ genisoimage -r -o tutorialenv.iso flask_main.py tutorial-env/lib/python3.5/site-
 
 ### Networking
 
-Setting up networking requires a TAP device. This will let the host machine pass traffic to your Unikernel. Setup the IP address 10.0.120.100. Your Unikernel will listen on 10.0.120.101.
+Setting up networking requires a TAP device. This will let the host machine pass traffic to your unikernel. Setup the IP address 10.0.120.100. Your unikernel will listen on 10.0.120.101.
 
 ```bash
 sudo ip tuntap add tap0 mode tap
@@ -52,14 +52,14 @@ sudo ip addr add 10.0.120.100/24 dev tap0
 sudo ip link set dev tap0 up
 ```
 
-### Building the Unikernel
+### Building the unikernel
 
-Now you are able to start the Unikernel. Refer to the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) for further details. This is where file locations are important!
+Now you are able to start the unikernel. Refer to the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) for further details. This is where file locations are important!
 
 You should already have a baked python.bin available in the current directory. 
 There should be a python.iso and stubetc.iso in the ../images/ directory.
 
-Using rumprun's arguments, launch the rumprun Unikernel with the generated ISO and the proper network settings.
+Using rumprun's arguments, launch the rumprun unikernel with the generated ISO and the proper network settings.
 
 ```bash
 rumprun kvm -i \
