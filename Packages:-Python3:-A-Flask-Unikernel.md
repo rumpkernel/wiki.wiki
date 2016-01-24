@@ -1,15 +1,14 @@
-# Running Flask
+# A Flask Unikernel
 
-At this point, you should have a Unikernel booting up and running the Python "Hello World"
-example. Now our goal is to:
+This tutorial will cover the following topics:
 
-* Build a Python environment with the modules we need
-* Include that environment in our unikernel
-* Setup networking
+* Building a Python environment containing our modules
+* Setting up networking for communication
+* Including that environment in our unikernel
 
-Building the Python environment is fairly straight forward. Using the same version of Python 
-as your Unikernel (probably 3.5.1) create a virtual environment and install any packages 
-you'd like available to your Unikernel. In this case we're just installing Flask.
+### Building the environment
+
+Building the Python environment is fairly straight forward. You will need to create a [Python Virtual Environment](https://docs.python.org/3/library/venv.html) running the same version of Python as your Unikernel (probably 3.5.1). Activate this environment and use pip to install any packages you require. For this tutorial, the only package we need is Flask.
 
 ```bash
   pyvenv-3.5 helloworld-env
@@ -17,26 +16,7 @@ you'd like available to your Unikernel. In this case we're just installing Flask
   pip install flask
 ```
 
-To include this environment in the Unikernel, we want to build an ISO containing our site
-packages. We will end up mounting this ISO inside the Unikernel. Just like we did for 
-the static Python build.
-
-```bash
-  genisoimage -r -o py3env.iso helloworld-env/lib/python3.5/site-packages
-```
-
-Setting up networking requires us to create a TAP device. This will let the host machine
-pass traffic to our Unikernel. We'll setup 10.0.120.100, and then our Unikernel will
-listen on 10.0.120.101.
-
-```bash
-  sudo ip tuntap add tap0 mode tap
-  sudo ip addr add 10.0.120.100/24 dev tap0
-  sudo ip link set dev tap0 up
-```
-
-We will avoid doing anything special for our Flask application. Just a basic example will
-be enough for now.
+With Flask installed, we need to create our *main* module. Just like the readme instructs us to do. Our module will be very simple for this tutorial.
 
 ```python
   # main.py
@@ -53,24 +33,28 @@ be enough for now.
       app.run(host='0.0.0.0')
 ```
 
-Now we are able to start our Unikernel. The following script should be familiar. We are
-following the steps from the README.md file from earlier. However we also setup networking
-and mount our Python environment in the site-packages directory that our Unikernel sees.
+To include all your requirements in the Unikernel, you will need to generate an ISO containing the installed packages and the main module. This ISO will be mounted inside the Unikernel (just the same as package readme).
 
 ```bash
-  #!/bin/sh
+  genisoimage -r -o py3env.iso main.py helloworld-env/lib/python3.5/site-packages
+```
 
-  PATH=/home/rday/Development/os/rump/qemu/bin:$PATH:/home/rday/Development/os/rump/rumprun/app-tools
+### Networking
 
-  cython --embed -v -3 -Werror main.py
-  x86_64-rumprun-netbsd-gcc main.c -o main.o \
-    -I../Python-3.5.1/pythondist/include/python3.5m \
-    -L../Python-3.5.1/pythondist/lib \
-    -lpython3.5m -lutil -lm -lz -lssl -lcrypto
-  
-  rumprun-bake hw_virtio main.bin main.o
+Setting up networking requires a TAP device. This will let the host machine pass traffic to your Unikernel. Setup the IP address 10.0.120.100. Your Unikernel will listen on 10.0.120.101.
 
-  rumprun qemu -i \
+```bash
+  sudo ip tuntap add tap0 mode tap
+  sudo ip addr add 10.0.120.100/24 dev tap0
+  sudo ip link set dev tap0 up
+```
+
+### Building the Unikernel
+
+Now you are able to start the Unikernel. Refer to the README for further details. You should already have a baked python.bin available. Using rumprun's arguments, launch the rumprun Unikernel with the generated ISO and the proper network settings.
+
+```bash
+  rumprun kvm -i \
 	-I if,vioif,'-net tap,ifname=tap0,script=no'\
         -W if,inet,static,10.0.120.101/24 \
 	-b ../../python.iso,/python/lib/python3.5 \
