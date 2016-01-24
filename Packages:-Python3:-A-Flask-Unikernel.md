@@ -6,7 +6,7 @@ This tutorial will cover the following topics:
 * Setting up networking for communication
 * Including the Python environment in your unikernel
 
-For this tutorial you will need to know the locations of a few files. To make things easier, begin in the *rumprun-packages/python3/examples/* directory. Make sure you have a properly build the Python package, and have verified the example from the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) works. If you begin in this directory, the code snippets will be easy to copy and paste.
+For this tutorial you will need to know the locations of a few files. To make things easier, begin in the *rumprun-packages/python3/examples/* directory. Make sure you have a properly built the Python package, and have verified the example from the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) works. If you begin in this directory, the code snippets will be easy to copy and paste.
 
 ### Building the environment
 
