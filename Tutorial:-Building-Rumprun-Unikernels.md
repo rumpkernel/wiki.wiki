@@ -55,16 +55,12 @@ specify anything.
 
 The second thing to know is that you specify the platform you want the
 unikernels to run on at this stage.  As a rule of thumb, use `xen` if
-you want to run on Xen, and `hw` if you want to run on anything else,
+you want to run on Xen[[1](#note1)], and `hw` if you want to run on anything else,
 including bare metal and KVM.
 
 Putting those two bits of information together, let's fetch the Rumprun
-repo and run the build script.  We specify `CC` explicitly just to show
-how it can be set.  (NOTE: if are not on OS X, you can skip the rest of
-this paragraph.  If you are on OS X, you need to obtain an ELF cross
-compiler which you specify to the process.  The host compiler is not
-usable because it generates the Mach-O object format instead of ELF.
-See [[Howto: Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]])
+repo and run the build script[[2](#note2)].  We specify `CC` explicitly just to show
+how it can be set.
 
 ```
 $ git clone http://repo.rumpkernel.org/rumprun
@@ -86,7 +82,16 @@ into our path so that we can execute the compiler later:
 ```
 $ export PATH="${PATH}:$(pwd)/rumprun/bin"
 ```
+<a name="note1">**NOTE 1:**</a>
+> To build the Rumprun toolchain for the `xen` platform, you need to have the
+> Xen headers installed. On Debian-based systems you can install these with
+> `apt-get install libxen-dev`.
 
+<a name="note2">**NOTE 2:**</a>
+> If you are on OS X, you need to obtain an ELF cross compiler which you
+specify to the process.  The host compiler is not usable because it generates
+the Mach-O object format instead of ELF. See 
+[[Howto: Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]]
 
 2. Building applications
 ========================
