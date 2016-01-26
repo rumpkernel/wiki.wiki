@@ -94,7 +94,7 @@ You can kill the window if everything looks good, and we'll go on to set up your
 
 Congratulations on launching a working Rump unikernel! Now we need to launch it on a network and configure your host machine so you can send HTTP requests to it.
 
-There are a few options here. QEMU does support port forwarding, but you may not find that useful for long lived or larger applications with complicated needs, so lets look into using [http://backreference.org/2010/03/26/tuntap-interface-tutorial/](Tun/Tap) (a purely software virtual network device).
+There are a few options here. QEMU does support port forwarding, but you may not find that useful for long lived or larger applications with complicated needs, so lets look into using [http://backreference.org/2010/03/26/tuntap-interface-tutorial/](http://backreference.org/2010/03/26/tuntap-interface-tutorial/) (a purely software virtual network device).
 
 Lets tell our system we now have a tap device named "tap0", give it a network (not the same as one that you are connected to already), and turn it on (you may need to be root or use sudo).
 
