@@ -1,13 +1,13 @@
 The [[Rumprun unikernel|Repo:-Rumprun]] enables running POSIX applications
 as unikernels on top of embedded systems and cloud hypervisors such as
 Xen and KVM.  This tutorial will go over the nuts and bolts of building
-and Rumprun unikernels.  The target audience is people wanting to create
+and running Rumprun unikernels. The target audience is people wanting to create
 packages on top of Rumprun.  It is not necessary to study this tutorial if
 you want to run existing packages for Rumprun, though doing so will give
 deep knowledge which may help in potential troubleshooting situations.
 
 While the main purpose of Rumprun is to support existing, unmodified
-applications, we will used a "hello world" class hand-crafted application
+applications, we will use a "hello world" class hand-crafted application
 here for simplicity reasons.  The skills you learn will be applicable
 to building real-world programs as Rumprun unikernels.  We will use
 commands which produce binaries for QEMU/KVM, but will out the necessary
@@ -211,7 +211,7 @@ we use the `-i` option to specify that we want an interactive session
 $ rumprun qemu -i helloer-rumprun.bin 
 ```
 
-You should see the results.  Press ctrl-C to exit QEMU.  If you system
+You should see the results.  Press ctrl-C to exit QEMU.  If your system
 supports KVM (kernel virtual machine), you can use `kvm` instead of
 `qemu` on the above command line.
 
@@ -234,7 +234,7 @@ $ rumprun -D qemu -i helloer-rumprun.bin
 
 We'll add GNU autotools support to our example program and show how
 to build it.  This section assumes you have the relevant GNU autotools
-installed of your host (autoconf, automake, etc.)
+installed on your host (autoconf, automake, etc.)
 
 ```
 $ cat > configure.ac << EOF
