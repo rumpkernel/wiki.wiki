@@ -2,6 +2,7 @@
 
 General information:
 
+- [[Available rump kernel components|Info:-Available-rump-kernel-components]]
 - [[Community|Info:-Community]]
 - [[Comparison of rump kernels with similar technologies|Info:-Comparison-of-rump-kernels-with-similar-technologies]]
 - [[Events|Info:-Events]]
