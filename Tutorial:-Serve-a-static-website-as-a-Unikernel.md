@@ -53,7 +53,7 @@ Now that you have the toolchain installed, lets find a Rump unikernel that fits 
 
 
 
-Previously, you had added Rumprun's tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
+Previously, you had added Rumprun's tools to your $PATH. If you look at it you will see you have various executable available to you, one will be called something like "arch-rumprun-netbsd-gcc" where "arch" is replaced by something meaningful about the architecture you are compiling for, e.g `x86_64-rumprun-netbsd-gcc`. You need to configure the package builder to know about that through changing the `config.mk` file. Please copy config.mk.dist to config.mk, and update `RUMPRUN_TOOLCHAIN_TUPLE` to `RUMPRUN_TOOLCHAIN_TUPLE=x86_64-rumprun-netbsd` (be sure not to add -gcc or any other suffix).
 
 Now that you have configured your package system, lets enter into nginx.
 
