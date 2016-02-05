@@ -203,7 +203,7 @@ Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/
 It is a early backronym that has not been used in any official context
 since early 2010, don't use it.  "Rump kernel" shall be the name of the
 technology, and the name of the technology shall be "rump kernel".
-"RUMP" shalt thou not use, neither shalt thou use "rump", excepting that
+"RUMP" shalt thou not use.  Neither shalt thou use "rump", excepting that
 thou then proceed to "kernel".  "R.U.M.P." is right out!
 
 
