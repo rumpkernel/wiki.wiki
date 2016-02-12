@@ -5,6 +5,7 @@ General information:
 - [[Available rump kernel components|Info:-Available-rump-kernel-components]]
 - [[Community|Info:-Community]]
 - [[Comparison of rump kernels with similar technologies|Info:-Comparison-of-rump-kernels-with-similar-technologies]]
+- [[Consultants for hire|Info:-Consultants-for-hire]]
 - [[Events|Info:-Events]]
 - [[FAQ|Info:-FAQ]]
 - [[File system images|Info:-File-system-images]]
