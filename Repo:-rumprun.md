@@ -209,7 +209,7 @@ Debugging
 Generally speaking, use `rumprun -D port` and `target remote:port` in
 `gdb`.
 
-More specifically speaking, this section is TODO.
+More details can be found  [[in the debugging tutorial|Debugging-with-gdb]]
 
 Logging
 =======
