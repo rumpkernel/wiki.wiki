@@ -93,7 +93,7 @@ Talks
   + _Antti Kantee_
   + FOSDEM 2013 Operating Systems track
   + general overview, demonstrates rump kernels running on Windows and in Firefox
-- __Ultralightweight Kernel Service Virtualization with Rump Kernels__ [[slides](https://github.com/rumpkernel/wiki/raw/master/talks/fosdem2012.pdf)]
+- __Ultralightweight Kernel Service Virtualization with Rump Kernels__ [[slides](https://github.com/rumpkernel/wiki/raw/master/talks/fosdem2012.pdf)] <a name=user-content-fosdem-2012></a>
   + _Antti Kantee_
   + FOSDEM 2012 Virtualization and Cloud Devroom
   + motivation, general overview, use cases
