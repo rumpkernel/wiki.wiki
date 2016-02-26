@@ -8,7 +8,7 @@ Documentation for specific issues:
 - [[Configuring a 802.11 device|Howto:-Configuring-a-802.11-device]]
 - [[Cross architecture execution|Howto:-Cross-architecture-execution]]
 - [[Cross compiling|Howto:-Cross-compiling]]
-- [[Debugging with gdb|Howto:-Debugging-with-gdb]]
+- [[Debugging Rumprun with gdb|Howto:-Debugging-Rumprun-with-gdb]]
 - [[Networking with if_virt|Howto:-Networking-with-if_virt]]
 - [[Profiling the TCP IP stack with LTTng|Howto:-Profiling-the-TCP-IP-stack-with-LTTng]]
 - [[Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]]
