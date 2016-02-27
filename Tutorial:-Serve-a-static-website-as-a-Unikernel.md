@@ -79,7 +79,6 @@ Lastly, we will boot the image and provide the config files by using QEMU (make 
 
 ```
     rumprun qemu -M 128 -i \
-        -b images/stubetc.iso,/etc \
         -b images/data.iso,/data \
         -- nginx.bin -c /data/conf/nginx.conf
 ```
@@ -118,15 +117,13 @@ The following command will do these things in this order:
 4. (-I) Create the guest network interface and attach an "iftag" to it.
 5. (-W) Configure the network interface for the VM's address (pick an IP on your TAP network with a different address than you used for the Tap0 interface)
 6. (-b) mount data.iso as a block device on /data of the unikernel
-7. (-b) mount subetc.iso as a block device on /etc of the unikernel
-8. (--) start nginx and tell it where the config file lives.
+7. (--) start nginx and tell it where the config file lives.
 
 ```
     rumprun qemu -i -M 128 \
         -I if,vioif,'-net tap,script=no,ifname=tap0'\
         -W if,inet,static,10.0.120.101/24 \
         -b images/data.iso,/data \
-        -b images/stubetc.iso,/etc \
         -- ./nginx.bin -c /data/conf/nginx.conf
 ```
 
