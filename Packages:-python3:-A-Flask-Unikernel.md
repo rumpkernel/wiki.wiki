@@ -57,7 +57,7 @@ sudo ip link set dev tap0 up
 Now you are able to start the unikernel. Refer to the [README](https://github.com/rumpkernel/rumprun-packages/blob/master/python3/README.md) for further details. This is where file locations are important!
 
 You should already have a baked python.bin available in the current directory. 
-There should be a python.iso and stubetc.iso in the ../images/ directory.
+There should be a python.iso in the ../images/ directory.
 
 Using rumprun's arguments, launch the rumprun unikernel with the generated ISO and the proper network settings.
 
@@ -66,7 +66,6 @@ rumprun kvm -i \
 	-I if,vioif,'-net tap,ifname=tap0,script=no' \
         -W if,inet,static,10.0.120.101/24 \
 	-b ../images/python.iso,/python/lib/python3.5 \
-	-b ../images/stubetc.iso,/etc \
 	-b tutorialenv.iso,/python/lib/python3.5/site-packages \
 	-e PYTHONHOME=/python \
         -- python.bin -m flask_main

@@ -6,8 +6,8 @@ system hierarchy.  To satisfy these demands, we mount file systems in
 the rump kernel file system namespace.  Any file system type, e.g. NFS,
 would do, but it's usually simplest mount a prepopulated image.
 
-## [rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)
-
-Rumprun-packages automatically supplies a file system image containing
-the necessary config files for every piece of software which requires
-them.  See the `stubetc` package for minimal `/etc` contents.
+Rumprun includes a tool calls _cookfs_ which, when given a directory
+tree, produces an object file which can be baked into the unikernel.
+Cookfs is available as tuple-cookfs, e.g. `x86_64-rumprun-netbsd-cookfs`.
+Rumprun-bake uses cookfs to include an automatically available skeleton
+`/etc` sufficient for most purposes.
