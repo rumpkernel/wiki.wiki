@@ -1,4 +1,20 @@
-Generally speaking, use `rumprun -D [port]` and `target remote:[port]` in gdb.
+Generally speaking, use `rumprun [platform] -p -D [port]` and `target remote:[port]` in gdb.
+
+#### Debugging 64-bit unikernels under KVM/QEMU
+Debugging a 64-bit rumprun unikernel under KVM/QEMU requires the following workaround due to a [GDB issue](https://sourceware.org/bugzilla/show_bug.cgi?id=13984):
+
+1. Start the unikernel, leaving it paused and waiting for GDB to connect: 
+  ````
+  rumprun [kvm|qemu] -p -D 1234 [...]
+  ````
+
+2. Run the following GDB command:
+  ````
+  gdb -q -ex "target remote:1234" -ex "hbreak x86_boot" -ex "continue" -ex "disconnect" -ex "quit"
+  ````
+
+  This will cause the unikernel to proceed past the transition from 32-bit mode to long mode and remain in a paused state.
+3. Re-launch GDB a second time as you would normally.
 
 #### Common gdb commands
 - `disas` or `disas startaddr endaddr` - disassembles around current PC or specific address
@@ -24,7 +40,7 @@ gdb -ex 'target remote:1234' hello.bin
 
 In another terminal, run the kernel:
 ```bash
-rumprun xen -D 1234 -i hello.bin
+rumprun xen -D 1234 -p -i hello.bin
 ```
 
 gdb prompt should stop on `0x0000` and wait for input:
