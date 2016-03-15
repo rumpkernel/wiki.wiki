@@ -10,7 +10,7 @@ Debugging a 64-bit rumprun unikernel under KVM/QEMU requires the following worka
 
 2. Run the following GDB command:
   ````
-  gdb -q -ex "target remote:1234" -ex "hbreak x86_boot" -ex "continue" -ex "disconnect" -ex "quit"
+  gdb -q -ex "target remote:1234" -ex "hbreak x86_boot" -ex "continue" -ex "disconnect" -ex "quit" unikernel.bin
   ````
 
   This will cause the unikernel to proceed past the transition from 32-bit mode to long mode and remain in a paused state.
