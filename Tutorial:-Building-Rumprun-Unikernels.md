@@ -334,7 +334,7 @@ Seems to work. We can now cross-compile it for Rumprun. Assuming the tools are i
 $ cd ..
 $ mkdir rumprun_bld
 $ cd rumprun_bld
-$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun/share/x86_64-rumprun-netbsd-toolchain.cmake ..
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun-x86_64/share/x86_64-rumprun-netbsd-toolchain.cmake ..
 $ make
 ```
 
