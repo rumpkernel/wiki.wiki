@@ -122,7 +122,7 @@ main()
 EOF
 ```
 
-You'll notice that the programming environment looks like like a normal
+You'll notice that the programming environment looks like a normal
 C/POSIX environment.  That compatibility is a given, otherwise existing
 software would not run.  So, let's try to run the above code _on the
 host_.  Checking that stuff runs on the host is not required when
