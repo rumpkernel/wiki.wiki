@@ -75,6 +75,8 @@ Building and installing the component libraries and tools
 Short version:
 
 ```
+git submodule init
+git submodule update
 CC=target-cc ./build-rr.sh platform
 ```
 
