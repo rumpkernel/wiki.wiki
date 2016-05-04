@@ -13,6 +13,14 @@ wish to add your own entry, see details at the bottom of the page.
   + Services: design and implementation, integration, performance optimization, training, troubleshooting, long-term roadmapping
   + Last update: 2/2016
 
+* Ruben Rubio Rey ([R3Systems Pty Ltd](https://manageacloud.com/))
+  + Email: [ruben@manageacloud.com](mailto:ruben@manageacloud.com)
+  + Location: Sydney, Australia
+  + Availability: full-time consultant
+  + Expertise: implementation of Rumprun unikernel, including continuous integration and continuous delivery pipelines
+  + Services: design and implementation, integration, training, automation of development pipelines
+  + Last update: 5/2016
+
 
 Adding entries
 --------------
