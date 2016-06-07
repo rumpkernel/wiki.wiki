@@ -58,7 +58,7 @@ Articles and publications
 Talks
 -----
 
-- __Running go on RumpRun or famous computer scientists you should know__ [slidedeck](https://speakerdeck.com/eyberg/running-go-on-rumprun)
+- __Running go on RumpRun or famous computer scientists you should know__ [[slides](https://speakerdeck.com/eyberg/running-go-on-rumprun)]
   + _Ian Eyberg_
   + SCALE 14X
 - __TCP/IP Offload to Minion Cores using Rump Kernels__ [[video](https://www.youtube.com/watch?v=Gt02N5ualXo), [slides](https://gandro.github.io/public/orconf/minionrump.pdf)]
