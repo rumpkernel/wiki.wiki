@@ -27,3 +27,9 @@ ways. Hence my obvious choice.
   written in C programming language.
 - A single deployable image which has Rumprun unikernel and Erlang along with
   whatever it needs to run (that is config, application bytecodes and NIFs).
+
+
+## General rumprun-packages
+
+- Add openssl to rumprun-packages, which would act as an alternative to
+  libressl.
