@@ -22,6 +22,7 @@ ways. Hence my obvious choice.
 
 
 - (**DONE**) Erlang runs on top of Rumprun unikernel, though largely unmodifed.
+- Can Erlang work with libressl?
 - Support Erlang NIFs, which involves loading dynamically loadable objects
   written in C programming language.
 - A single deployable image which has Rumprun unikernel and Erlang along with
