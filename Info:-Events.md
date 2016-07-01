@@ -1,3 +1,5 @@
+<!-- RUMPWIKI_NOINDEX -->
+
 This page lists events pertaining to rump kernels, both ones which offer(ed) presentations or ones where
 submitting a proposal would be appropriate.
 
