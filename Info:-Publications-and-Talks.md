@@ -58,6 +58,10 @@ Articles and publications
 Talks
 -----
 
+- __The Rumprun Unikernel__ [[slides](https://gandro.github.io/public/pkgsrcCon16/rumprun.pdf)]
+  + _Sebastian Wicki_
+  + pkgsrcCon 2016
+  + Introduction to the Rumprun unikernel
 - __Running go on RumpRun or famous computer scientists you should know__ [[slides](https://speakerdeck.com/eyberg/running-go-on-rumprun)]
   + _Ian Eyberg_
   + SCALE 14X
