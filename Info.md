@@ -12,3 +12,4 @@ General information:
 - [[Publications and Talks|Info:-Publications-and-Talks]]
 - [[Reference manuals|Info:-Reference-manuals]]
 - [[Software, scripts, etc.|Info:-Software,-scripts,-etc.]]
+- [[Who Uses Rump Kernels|Info:-Who-Uses-Rump-Kernels]]
