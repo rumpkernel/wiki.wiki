@@ -10,6 +10,9 @@ Use the template at the end of this page as a guide.
   * URL: https://releng.netbsd.org/test-results.html
 
 
+* [DeferPanic](https://deferpanic.net)
+  * Supports compiling a handful of languages down to Rumprun based unikernels in particular and provides infrastructure more suited for unikernels in general.
+
 Template
 --------
 
