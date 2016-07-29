@@ -50,6 +50,7 @@ To build the toolchain, you mainly need to compile binutils and gcc:
 
 ```
 # we need a proper GCC to build another one
+brew update
 brew install gcc
 
 # the directory for the generated files
@@ -58,16 +59,16 @@ mkdir toolchain
 #required environment variables
 export PREFIX=$PWD/toolchain
 export TARGET=x86_64-netbsd
-export CC=/usr/local/bin/gcc-5
-export CXX=/usr/local/bin/g++-5
-export LD=/usr/local/bin/gcc-5
+export CC=/usr/local/bin/gcc-6
+export CXX=/usr/local/bin/g++-6
+export LD=/usr/local/bin/gcc-6
 export CFLAGS=-Wno-error=deprecated-declarations
 
 # Download and build binutils
 
-curl -O http://ftp.gnu.org/gnu/binutils/binutils-2.25.tar.gz
-tar xvf binutils-2.25.tar.gz 
-cd binutils-2.25
+curl -O http://ftp.gnu.org/gnu/binutils/binutils-2.26.1.tar.gz
+tar xvf binutils-2.26.1.tar.gz 
+cd binutils-2.26.1
 ./configure --prefix=$PREFIX --target=$TARGET --disable-nls
 make
 make install
@@ -76,9 +77,9 @@ cd ..
 
 # Download and build GCC
 
-curl -O http://ftp.gnu.org/gnu/gcc/gcc-5.1.0/gcc-5.1.0.tar.gz
-tar xvzf gcc-5.1.0.tar.gz 
-cd gcc-5.1.0
+curl -O http://ftp.gnu.org/gnu/gcc/gcc-6.1.0/gcc-6.1.0.tar.gz
+tar xvzf gcc-6.1.0.tar.gz 
+cd gcc-6.1.0
 ./contrib/download_prerequisites
 ./configure --prefix=$PREFIX --target=$TARGET --disable-nls --enable-languages=c --without-headers
 make all-gcc
