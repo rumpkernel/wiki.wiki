@@ -2,9 +2,15 @@
 
 These are _unofficial_ [Docker](https://www.docker.com/) images provided by me
 ([[Martin Lucina|People:-Martin-Lucina]]).  They are a work in progress, and
-the image names may change.  I'd appreciate feedback from folks who know more
-about Docker in improving these containers, please send it to the
+the image names, functionality or "interface" may change.  Send feedback to the
 [[mailing list|Info: Community]] or directly to me at <mato@rumpkernel.org>.
+
+## Available Images
+
+* [mato/rumprun-toolchain-hw-x86_64](https://hub.docker.com/r/mato/rumprun-toolchain-hw-x86_64/): `x86_64` toolchain for the `hw` target
+* [mato/rumprun-toolchain-hw-i686](https://hub.docker.com/r/mato/rumprun-toolchain-hw-x86_64/): `i686` toolchain for the `hw` target
+* [mato/rumprun-toolchain-xen-x86_64](https://hub.docker.com/r/mato/rumprun-toolchain-hw-x86_64/): `x86_64` toolchain for the `xen` target
+* [mato/rumprun-toolchain-xen-i686](https://hub.docker.com/r/mato/rumprun-toolchain-hw-x86_64/): `i686` toolchain for the `xen` target
 
 ## Usage
 
@@ -23,13 +29,9 @@ container in case you wish to install other packages, which you will almost
 certainly want to do as the images only contain the minimum needed to clone
 and build the toolchain.
 
-You can find the full list of available toolchains at:
-https://hub.docker.com/u/mato/
-
 ## Technical details
 
-The images are fully automated builds, using the Dockerfiles in my Github
-repository: https://github.com/mato/rumprun-docker-builds
+The images are fully automated builds, using Dockerfiles from the [mato/rumprun-docker-builds](https://github.com/mato/rumprun-docker-builds) repository.
 
 They are automatically rebuilt and pushed by Docker Hub when all of the
 following are true:
@@ -39,6 +41,3 @@ following are true:
    Docker image.
 2. The resulting toolchain builds and can successfully compile and bake a
    "Hello, World" program.
-
-This will be improved in future to run the same tests as the regular Travis CI
-build for rumprun.
