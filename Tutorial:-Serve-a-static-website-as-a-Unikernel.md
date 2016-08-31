@@ -22,7 +22,7 @@ The Rumprun repo provides the tools someone who develops unikernels based on rum
 
 First we'll need to download the repository and its dependencies:
 
-    git clone https://github.com/rumpkernel/rumprun.git
+    git clone http://repo.rumpkernel.org/rumprun
     cd rumprun
     git submodule update --init
 
