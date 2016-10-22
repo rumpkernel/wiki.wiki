@@ -1,6 +1,6 @@
 In this tutorial we cover the basic steps for using rump kernels as
-a kernel development and debugging facility, all in the comform of
-userspace using standard userspace tools.  As a use case, will study
+a kernel development and debugging facility, all in the comfort of
+userspace using standard userspace tools.  As a use case, we will study
 examining file system operations, modifying a file system driver and
 seeing what happens if we introduce a kernel panic.
 
