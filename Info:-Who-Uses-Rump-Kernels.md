@@ -13,6 +13,9 @@ Use the template at the end of this page as a guide.
 * [DeferPanic](https://deferpanic.net)
   * Supports compiling a handful of languages down to Rumprun based unikernels in particular and provides infrastructure more suited for unikernels in general.
 
+* [GWU Systems Group](http://composite.seas.gwu.edu)
+  * Device driver, and legacy functionality support for our research OS.
+
 Template
 --------
 
