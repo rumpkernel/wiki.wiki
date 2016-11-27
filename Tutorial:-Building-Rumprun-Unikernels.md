@@ -68,8 +68,12 @@ $ cd rumprun
 $ git submodule update --init
 $ CC=cc ./build-rr.sh hw
 [...]
->> Built rumprun for hw : x86_64-rumprun-netbsd
->> cc: x86_64-rumprun-netbsd-gcc
+>> toolchain tuple: x86_64-rumprun-netbsd
+>> cc wrapper: x86_64-rumprun-netbsd-gcc
+>> installed to "/root/rumprun/./rumprun"
+>>
+>> Set tooldir to front of $PATH (bourne-style shells)
+. "/root/rumprun/./obj-amd64-hw/config-PATH.sh"
 >>
 >> ./build-rr.sh ran successfully
 ```
