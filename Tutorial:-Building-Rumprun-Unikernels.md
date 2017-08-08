@@ -370,7 +370,7 @@ On the host, you can build and run as before. For Rumprun cross-compilation, we 
 ```
 $ mkdir rumprun_bld
 $ cd rumprun_bld
-$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun/share/x86_64-rumprun-netbsd-toolchain.cmake -DRUMPRUN_PLATFORM=hw_generic ..
+$ cmake -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../../rumprun/rumprun-x86_64/share/x86_64-rumprun-netbsd-toolchain.cmake -DRUMPRUN_PLATFORM=hw_generic ..
 $ make
 ```
 
