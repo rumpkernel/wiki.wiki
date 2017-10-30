@@ -9,7 +9,7 @@ Reading
 
 The most succinct description of the architecture, motivation and history, including some use cases, is the ;login: magazine article "Rump Kernels: No OS? No Problem!".  You can find a free copy [here](http://rumpkernel.org/misc/usenix-login-2014/).
 
-For more in-depth knowledge, reading [The Design and Implementation of the Anykernel and Rump Kernels](http://lib.tkk.fi/Diss/2012/isbn9789526049175/isbn9789526049175.pdf) is recommended.  Notably, read or skim chapters 2 and 3.  Since the book was written in 2011-2012, some parts will be out-of-date, but chapters 2 and 3 are still mostly accurate.  As a rule of thumb, if anything conflicts with the article we suggested to read first, that information is out-of-date in the book.  (we are working on an updated version of the book, which will hopefully be finished by the end of 2015).
+For more in-depth knowledge, reading [The Design and Implementation of the Anykernel and Rump Kernels](http://book.rumpkernel.org/) is recommended.  Notably, read or skim chapters 2 and 3.
 
 After reading those, you should have a solid understanding of what and why a rump kernel is.  If you still want to study more, check out the [[Articles|Info: External articles, tutorials-and-howto's]] and [[Publications|Info: Publications and Talks]] pages on this wiki.
 
