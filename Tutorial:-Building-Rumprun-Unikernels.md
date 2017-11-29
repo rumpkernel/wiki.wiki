@@ -14,8 +14,7 @@ commands which produce binaries for QEMU/KVM, but will out the necessary
 replacements if you want to follow the tutorial on Xen instead.
 
 
-What we will be covering
-========================
+# What we will be covering
 
 1. Building the Rumprun Platform
 2. Building applications
@@ -29,8 +28,7 @@ If something does not work, and you cannot figure out how to move forward,
 please contact [[the community|Info:-Community]] for assistance.
 
 
-1. Building the Rumprun Platform
-================================
+# 1. Building the Rumprun Platform
 
 The first thing to note is that Rumprun unikernels are always
 cross-compiled.  In practical terms, that statement means that the
@@ -97,8 +95,7 @@ specify to the process.  The host compiler is not usable because it generates
 the Mach-O object format instead of ELF. See 
 [[Howto: Set up a Rumprun toolchain in Mac OS X|Howto:-Set-up-a-Rumprun-toolchain-in-Mac-OS-X]]
 
-2. Building applications
-========================
+# 2. Building applications
 
 So we have the platform built.  How does that translate into a running
 program?  Usually, you have to build and link the application.  That's
@@ -203,8 +200,7 @@ $ rumprun-bake hw_generic helloer-rumprun.bin helloer-rumprun
 That's it.  We can now run the binary.
 
 
-3. Running applications
-=======================
+# 3. Running applications
 
 As mentioned earlier, we provide the `rumprun` tool for running Rumprun
 unikernels.  Let's try the same snippet as earlier, which one exception:
@@ -230,8 +226,7 @@ TIP: if you want to see what `rumprun` actually does, run it with the
 $ rumprun -D qemu -i helloer-rumprun.bin 
 ```
 
-4. Build Frameworks
-===================
+# 4. Build Frameworks
 
 4.1 GNU autotools
 -----------------
@@ -405,8 +400,7 @@ for hints and clues on how to handle other build systems.  Also, you
 are invited to add coverage to this tutorial.
 
 
-Homework
-========
+# Homework
 
 Please try the above techniques for building some of your favorite
 software as Rumprun unikernels, and report success or failure
