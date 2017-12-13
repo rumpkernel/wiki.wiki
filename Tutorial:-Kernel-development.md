@@ -33,6 +33,7 @@ $ cd br
 $ ./buildrump.sh
 $ cd ..
 $ git clone http://repo.rumpkernel.org/rumpctrl rc
+$ git submodule update --init
 $ cd rc
 $ ./buildnb.sh
 $ cd ..
