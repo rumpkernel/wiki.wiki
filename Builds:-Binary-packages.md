@@ -25,6 +25,7 @@ Fedora 21 [RPM](https://build.opensuse.org/package/binaries/home:staal1978/rump?
 * NetBSD: pkgsrc/misc/rump
 * DragonFly BSD: pkgsrc/misc/rump
 * Solaris: pkgsrc/misc/rump
+* FreeBSD: [misc/rumprun](https://www.freshports.org/misc/rumprun/)
 
 File system utilities
 --------------------------------
