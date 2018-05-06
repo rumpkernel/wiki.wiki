@@ -34,6 +34,8 @@ Lucky us, everything needed to do a build is provided in a simple script, so we 
 
     ./build-rr.sh hw
 
+If this command fails to execute you may need to install binutils on your system
+
 This will take a while as you are compiling both C and C++ code (you should see a lot of text streaming by your terminal). Once you are done (you will know because it says "build-rr ran successfully") you must add the path of tools to your user path. This can be done quickly by typing this in (if you use Bash):
 
     export PATH=${PATH}:$(pwd)/rumprun/bin
