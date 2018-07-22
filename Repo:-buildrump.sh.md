@@ -2,7 +2,7 @@ This page describes [buildrump.sh](http://repo.rumpkernel.org/buildrump.sh).
 
 The `buildrump.sh` script builds unmodified NetBSD kernel drivers such
 as file systems and the TCP/IP stack as components which can be linked
-to from *rump kernels*.  These lightweight rump kernels run on
+to form *rump kernels*.  These lightweight rump kernels run on
 top of a high-level hypercall interface which is straightforward to
 implement for most environments.  This repository includes the hypercall
 implementation for running in userspace on POSIX hosts, with alternative
