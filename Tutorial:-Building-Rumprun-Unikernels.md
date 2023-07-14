@@ -61,7 +61,7 @@ repo and run the build script[[2](#note2)].  We specify `CC` explicitly just to 
 how it can be set.
 
 ```
-$ git clone http://repo.rumpkernel.org/rumprun
+$ git clone https://github.com/rumpkernel/rumprun
 $ cd rumprun
 $ git submodule update --init
 $ CC=cc ./build-rr.sh hw
@@ -395,7 +395,7 @@ Others
 Other cross-compile compatible build frameworks will
 work roughly the same way as the ones we covered, usually
 by setting the toolchain in the environment.  Look at the
-[Rumprun-packages](http://repo.rumpkernel.org/rumprun-packages) repo
+[Rumprun-packages](https://github.com/rumpkernel/rumprun-packages) repo
 for hints and clues on how to handle other build systems.  Also, you
 are invited to add coverage to this tutorial.
 
