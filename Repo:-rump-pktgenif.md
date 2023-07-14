@@ -1,4 +1,4 @@
-This page describes [rump-pktgenif](http://repo.rumpkernel.org/rump-pktgenif/).
+This page describes [rump-pktgenif](https://github.com/rumpkernel/rump-pktgenif/).
 
 Rump-pktgenif is a test tool meant for measuring and
 improving performance with packets traveling both up and down the stack.
@@ -10,7 +10,7 @@ Note: rump-pktgenif is a developer tool not meant for end users.
 How to build & run
 ------------------
 
-The tool depends on [buildrump.sh](http://repo.rumpkernel.org/buildrump.sh) and [rumpctrl](http://repo.rumpkernel.org/rumpctrl).  After you have those prerequisites built and installed,
+The tool depends on [buildrump.sh](https://github.com/rumpkernel/buildrump.sh) and [rumpctrl](https://github.com/rumpkernel/rumpctrl).  After you have those prerequisites built and installed,
 you can compile the tool by running `rumpmake` (located in the tooldir in the buildrump.sh build).
 Then, copy `tool/config.sh.example` to `tool/config.sh` and edit the path of `RUMPRUNDIR` in
 that file.  After this, you are ready to run the tool.
