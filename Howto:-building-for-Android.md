@@ -27,4 +27,5 @@ unmounting done
 halted
 ````
 
-Testing is not yet very extensive, so please report any issues. Currently there is a build server at http://builds.rumpkernel.org/, not running tests.
+Testing is not yet very extensive, so please report any issues.
+Also see [[Builds:-Continuous-integration]].
