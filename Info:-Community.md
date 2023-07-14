@@ -20,4 +20,4 @@ __IRC__: `#rumpkernel-builds` on irc.freenode.net, commit messages and CI build 
 
 __Developer meta-documentation__:
 * [Rump kernel contribution guidelines](http://www.rumpkernel.org/contrib.html)
-* [Wiki editing guidelines](http://repo.rumpkernel.org/wiki)
+* [Wiki editing guidelines](https://github.com/rumpkernel/wiki)
