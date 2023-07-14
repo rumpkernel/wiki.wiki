@@ -5,7 +5,7 @@ Currently, support is available for Linux, Android, the BSDs and Cygwin.
 There is also nascent support for Mac OS X.
 
 The easiest way to build rump kernels for userspace targets is to use
-[buildrump.sh](http://repo.rumpkernel.org/buildrump.sh), either
+[buildrump.sh](https://github.com/rumpkernel/buildrump.sh), either
 natively for fast systems or via a cross compiler for slower systems.
 
 History
@@ -30,7 +30,7 @@ build and run rump kernels on for example Linux and FreeBSD.
 
 Though pkgsrc made building rump kernels on non-NetBSD easy, it still required
 an expert to update the NetBSD source tree that the package built.  The
-next turning point came in 2012 with [buildrump.sh](http://repo.rumpkernel.org/buildrump.sh),
+next turning point came in 2012 with [buildrump.sh](https://github.com/rumpkernel/buildrump.sh),
 which strived to reach the same level of usability as NetBSD's legendary
 build script, _build.sh_.  With the buildrump.sh script, it finally became
 easy to build a given NetBSD source tree as rump kernels for a given target
@@ -44,7 +44,7 @@ The default option is to use pthreads for threading, but there is also a [[fiber
 Tested hosts
 ============
 
-Continuous testing and integration for userspace builds is available at http://builds.rumpkernel.org.
+Continuous testing and integration for userspace builds is available at [[Builds:-Continuous-integration]].
 
 Tested machine architectures include _x86_ (32/64bit), _ARM_, _PowerPC_
 (32/64bit), _MIPS_ (32bit) and _UltraSPARC_ (32/64bit).
