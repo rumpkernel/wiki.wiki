@@ -1,4 +1,4 @@
 <!-- RUMPWIKI_NOINDEX -->
 
-See the [Rumprun unikernel](http://repo.rumpkernel.org/rumprun/) for the
+See the [Rumprun unikernel](https://github.com/rumpkernel/rumprun/) for the
 results of this project.
