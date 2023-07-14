@@ -22,7 +22,7 @@ The Rumprun repo provides the tools someone who develops unikernels based on rum
 
 First we'll need to download the repository and its dependencies:
 
-    git clone http://repo.rumpkernel.org/rumprun
+    git clone https://github.com/rumpkernel/rumprun
     cd rumprun
     git submodule update --init
 
@@ -44,13 +44,13 @@ Now that you have appended the directory where all your new tools are to your $P
 
 ## If you run into problems compiling...
 
-If you run into problems please document all the steps you took and all the logs of your build output. Try to make it easy for someone else to recreate and see what happened on their own. If unsure about where to submit bugs, please create them at http://repo.rumpkernel.org/rumprun. [ You may also wish to ask the community for help.](http://wiki.rumpkernel.org/Info%3A-Community)
+If you run into problems please document all the steps you took and all the logs of your build output. Try to make it easy for someone else to recreate and see what happened on their own. If unsure about where to submit bugs, please create them at https://github.com/rumpkernel/rumprun. You may also wish to ask [[the community|Info:-Community]] for help.
 
 # 2. Getting nginx to build and launch on qemu
 
 Now that you have the toolchain installed, lets find a Rump unikernel that fits our needs. Lucky for us, one that builds Nginx already exists! You'll want to download that project into a new directory.
 
-    git clone http://repo.rumpkernel.org/rumprun-packages
+    git clone https://github.com/rumpkernel/rumprun-packages
     cd rumprun-packages/
 
 
@@ -129,7 +129,7 @@ The following command will do these things in this order:
         -- ./nginx.bin -c /data/conf/nginx.conf
 ```
 
-[ There is a related guide for more ways to configure tun and tap for use with Rump.](http://wiki.rumpkernel.org/Howto%3A-Networking-with-if_virt)
+[[There is a related guide for more ways to configure tun and tap for use with Rump.|Howto:-Networking-with-if_virt]]
 
 If everything works, you should be able to visit the IP address you provided to rumprun and see it working:
 
