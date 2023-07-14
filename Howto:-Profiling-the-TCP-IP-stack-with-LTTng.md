@@ -8,7 +8,7 @@ thread can run.  To understand how to optimize the host's scheduling, we need
 to understand what is happening.
 
 For packet generation, we will use
-[rump-pktgenif](http://repo.rumpkernel.org/rump-pktgenif).
+[rump-pktgenif](https://github.com/rumpkernel/rump-pktgenif).
 For tracing, we will use [LTTng](http://lttng.org), and will run the
 rump kernel in userspace on Linux.
 
