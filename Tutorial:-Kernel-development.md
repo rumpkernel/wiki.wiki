@@ -28,11 +28,11 @@ have these already built (e.g. because you completed [[Getting Started|Tutorial:
 1. Run (terminal 1):
 
 ```
-$ git clone http://repo.rumpkernel.org/buildrump.sh br
+$ git clone https://github.com/rumpkernel/buildrump.sh br
 $ cd br
 $ ./buildrump.sh
 $ cd ..
-$ git clone http://repo.rumpkernel.org/rumpctrl rc
+$ git clone https://github.com/rumpkernel/rumpctrl rc
 $ git submodule update --init
 $ cd rc
 $ ./buildnb.sh
