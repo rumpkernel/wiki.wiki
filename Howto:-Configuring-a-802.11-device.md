@@ -8,7 +8,7 @@ followed the instructions for setting up userspace PCI device drivers and built 
 components (see [[here|Repo:-pci-userspace-linux]]). Finally, we assume that you have rumpctrl available.
 
 Let's assume you have a rump kernel server already running with the necessary components
-loaded.  If not, see the self-contained example in http://repo.rumpkernel.org/pci-userspace-linux/tree/master/examples/if_iwn -- you could also use `rump_server`, but using a self-contained C program may be
+loaded.  If not, see the self-contained example in https://github.com/rumpkernel/pci-userspace/tree/master/examples/if_iwn -- you could also use `rump_server`, but using a self-contained C program may be
 easier to handle.
 
 In any case, let's assume your kernel server is running, and you've started your rumpctrl session.
