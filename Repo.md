@@ -12,7 +12,7 @@ Wiki pages of repositories:
 The Big Picture
 ===============
 
-As you can see from above, repo.rumpkernel.org hosts many repositories.
+As you can see from above, https://github.com/rumpkernel hosts many repositories.
 The remainder of this page is a high-level overview of the functionality
 offered by the various repositories, and how they play together.
 
