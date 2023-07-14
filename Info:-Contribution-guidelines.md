@@ -1,0 +1,1 @@
+TODO: add guidelines from the old rumpkernel dot org /contrib.html page.
