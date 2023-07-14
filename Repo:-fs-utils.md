@@ -1,4 +1,4 @@
-This page describes [fs-utils](http://repo.rumpkernel.org/fs-utils).
+This page describes [fs-utils](https://github.com/rumpkernel/fs-utils).
 
 The goal of fs-utils is to provide a set of utilities for accessing and
 modifying file system images without having to use host kernel mounts.
@@ -129,7 +129,7 @@ When building from source, you must first ensure the prerequisites are
 available.  fs-utils uses file system drivers provided by rump kernels.
 Build and install them in the following manner:
 
-- Clone the buildrump.sh repository (http://repo.rumpkernel.org/buildrump.sh)
+- Clone the buildrump.sh repository (https://github.com/rumpkernel/buildrump.sh)
 - Build and install: `./buildrump.sh -d destbase checkout fullbuild`
 
 The destbase directory can be e.g. `/usr/local`.
