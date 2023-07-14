@@ -48,10 +48,10 @@ which runs on current operating systems (sometimes also referred to as
 "legacy" software in a unikernel context).
 
 The rump kernel project provides the [Rumprun
-unikernel](http://repo.rumpkernel.org/rumprun), which optionally supports
+unikernel](https://github.com/rumpkernel/rumprun), which optionally supports
 a POSIX'y application interface and has been tested to run plenty of
 unmodified real world software such as web servers and databases (see
-[rumprun-packages](http://repo.rumpkernel.org/rumprun-packages)).
+[rumprun-packages](https://github.com/rumpkernel/rumprun-packages)).
 Over 99% of the code in the Rumprun stack is used unmodified from
 upstream, thereby providing high confidence that things will also work.
 
