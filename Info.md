@@ -6,6 +6,7 @@ General information:
 - [[Community|Info:-Community]]
 - [[Comparison of rump kernels with similar technologies|Info:-Comparison-of-rump-kernels-with-similar-technologies]]
 - [[Consultants for hire|Info:-Consultants-for-hire]]
+- [[Contribution guidelines|Info:-Contribution-guidelines]]
 - [[FAQ|Info:-FAQ]]
 - [[File system images|Info:-File-system-images]]
 - [[Notes on hardware platforms|Info:-Notes-on-hardware-platforms]]
