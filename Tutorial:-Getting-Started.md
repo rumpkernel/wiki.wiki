@@ -7,7 +7,7 @@ If you find this tutorial lacking in any way, please suggest improvements on the
 Reading
 =======
 
-The most succinct description of the architecture, motivation and history, including some use cases, is the ;login: magazine article "Rump Kernels: No OS? No Problem!".  You can find a free copy [here](http://rumpkernel.org/misc/usenix-login-2014/).
+The most succinct description of the architecture, motivation and history, including some use cases, is the ;login: magazine article "Rump Kernels: No OS? No Problem!".  You can find a free copy [here](https://www.usenix.org/publications/login/october-2014-vol-39-no-5/rump-kernels-no-os-no-problem/).
 
 For more in-depth knowledge, reading [The Design and Implementation of the Anykernel and Rump Kernels](http://book.rumpkernel.org/) is recommended.  Notably, read or skim chapters 2 and 3.
 
@@ -38,7 +38,7 @@ Notably, the `buildrump.sh` stage is necessary only if you want to run rump kern
 In more concrete terms, for `buildrump.sh`:
 
 ```
-git clone http://repo.rumpkernel.org/buildrump.sh
+git clone https://github.com/rumpkernel/buildrump.sh
 cd buildrump.sh
 ./buildrump.sh
 ```
@@ -46,7 +46,7 @@ cd buildrump.sh
 And for `rumpctrl`:
 
 ```
-git clone http://repo.rumpkernel.org/rumpctrl
+git clone https://github.com/rumpkernel/rumpctrl
 cd rumpctrl
 git submodule update --init
 ./buildnb.sh
