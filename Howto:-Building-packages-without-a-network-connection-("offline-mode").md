@@ -12,7 +12,7 @@ Note: if you do not start with a clean buildrump.sh pull, you may have to run `t
 Other repositories
 ------------------
 
-* `git pull http://repo.rumpkernel.org/repository`
+* `git pull https://github.com/rumpkernel/repository`
 * `cd repository`
 * `git submodule update --init --recursive`
 * `find . -name .git | xargs rm -rf`
