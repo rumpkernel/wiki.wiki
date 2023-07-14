@@ -1,4 +1,4 @@
-The [hardware (``hw'') platform](http://repo.rumpkernel.org/rumprun) runs both
+The [hardware (``hw'') platform](https://github.com/rumpkernel/rumprun) runs both
 on top of actual hardware as on top of various virtual machine hypervisors.
 It supports both virtio drivers and hardware drivers.
 
