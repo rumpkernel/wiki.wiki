@@ -26,12 +26,12 @@ of success grew.  Your mileage may vary.
 ## Compiling rump-pktgenif
 
 As a prerequisite, you need
-[buildrump.sh](http://repo.rumpkernel.org/buildrump.sh).
+[buildrump.sh](https://github.com/rumpkernel/buildrump.sh).
 The latest version is recommended.
 
 To fetch and build, simply run:
 
-        git clone http://repo.rumpkernel.org/rump-pktgenif
+        git clone https://github.com/rumpkernel/rump-pktgenif
         cd rump-pktgenif
         rumpmake USE_LTTNG=1 dependall
 
