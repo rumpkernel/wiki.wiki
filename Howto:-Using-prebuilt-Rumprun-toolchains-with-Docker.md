@@ -3,7 +3,7 @@
 These are _unofficial_ [Docker](https://www.docker.com/) images provided by me
 ([[Martin Lucina|People:-Martin-Lucina]]).  They are a work in progress, and
 the image names, functionality or "interface" may change.  Send feedback to the
-[[mailing list|Info: Community]] or directly to me at <mato@rumpkernel.org>.
+[[mailing list|Info: Community]] or directly to me at https://github.com/mato.
 
 ## Available Images
 
