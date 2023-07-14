@@ -1,4 +1,4 @@
-This page describes [rumpctrl](http://repo.rumpkernel.org/rumpctrl).
+This page describes [rumpctrl](https://github.com/rumpkernel/rumpctrl).
 If you are completely unfamiliar the rump kernel ecosystem, we suggest following
 the [[Getting Started Tutorial|Tutorial:-Getting-Started]] before attempting to
 read the rest of this page.
