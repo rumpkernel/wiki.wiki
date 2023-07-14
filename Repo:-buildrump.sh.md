@@ -1,4 +1,4 @@
-This page describes [buildrump.sh](http://repo.rumpkernel.org/buildrump.sh).
+This page describes [buildrump.sh](https://github.com/rumpkernel/buildrump.sh).
 
 The `buildrump.sh` script builds unmodified NetBSD kernel drivers such
 as file systems and the TCP/IP stack as components which can be linked
@@ -7,7 +7,7 @@ top of a high-level hypercall interface which is straightforward to
 implement for most environments.  This repository includes the hypercall
 implementation for running in userspace on POSIX hosts, with alternative
 implementations such as for the
-[Xen hypervisor](http://wiki.rumpkernel.org/Platforms:-Xen-DomU)
+[[Xen hypervisor|Platforms:-Xen-DomU]]
 being hosted elsewhere.
 
 In other words, rump kernels enable embedding unmodified kernel drivers
@@ -100,7 +100,7 @@ Kernel-only mode
 If the `-k` kernel-only parameter is specified, the script will
 omit building the POSIX hypercall implementation.  This is useful if
 you are developing your own hypercall layer implementation.  See the
-[rumprun](http://repo.rumpkernel.org/rumprun) repository
+[rumprun](https://github.com/rumpkernel/rumprun) repository
 for the canonical example of using `-k`.
 
 Setting compile flags
