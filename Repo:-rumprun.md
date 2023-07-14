@@ -1,5 +1,5 @@
 The page describes the [Rumprun
-repository](http://repo.rumpkernel.org/rumprun).
+repository](https://github.com/rumpkernel/rumprun).
 If you are completely unfamiliar the rump kernel ecosystem, we suggest following
 the [[Getting Started Tutorial|Tutorial:-Getting-Started]] before attempting to
 read the rest of this page.
