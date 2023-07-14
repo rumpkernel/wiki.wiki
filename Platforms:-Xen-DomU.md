@@ -4,5 +4,5 @@ after userspace and the Linux kernel, and was the first platform to
 support Rumprun.
 
 The source code is available from [the Rumprun
-repository](http://repo.rumpkernel.org/rumprun) under the
+repository](https://github.com/rumpkernel/rumprun) under the
 directory __platform/xen__.
