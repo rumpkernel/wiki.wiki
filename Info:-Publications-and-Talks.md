@@ -18,7 +18,7 @@ Articles and publications
   + AsiaBSDCon 2015
   + see title for summary ;-)
   + fun fact: slides are hosted on a Rumprun stack running on Xen
-- __Rump Kernels: No OS? No Problem!__ [[paper](http://rumpkernel.org/misc/usenix-login-2014/)]
+- __Rump Kernels: No OS? No Problem!__ [[paper](https://www.usenix.org/publications/login/october-2014-vol-39-no-5/rump-kernels-no-os-no-problem)]
   +  _Antti Kantee, Justin Cormack_
   + USENIX ;login:, October 2014
   + summary of rump kernels, especially from the perspective of Rumprun.
