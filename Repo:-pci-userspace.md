@@ -1,4 +1,4 @@
-This wiki page describes [pci-userspace](http://repo.rumpkernel.org/pci-userspace).
+This wiki page describes [pci-userspace](https://github.com/rumpkernel/pci-userspace).
 
 The repository contains support for running NetBSD kernel PCI device drivers in rump kernels in userspace.  Support is generic, so more or less any device driver could work, though currently
 the build infra offers only a handful of drivers.
