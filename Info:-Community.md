@@ -19,5 +19,5 @@ rumpkernel-builds@freelists.org.  You can [subscribe here](https://www.freelists
 __IRC__: `#rumpkernel-builds` on irc.freenode.net, commit messages and CI build results.
 
 __Developer meta-documentation__:
-* [Rump kernel contribution guidelines](http://www.rumpkernel.org/contrib.html)
+* [[Rump kernel contribution guidelines|Info:-Contribution-guidelines]]
 * [Wiki editing guidelines](https://github.com/rumpkernel/wiki)
