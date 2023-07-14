@@ -1,7 +1,7 @@
-This page describes [drv-netif-dpdk](http://repo.rumpkernel.org/drv-netif-dpdk).
+This page describes [drv-netif-dpdk](https://github.com/rumpkernel/drv-netif-dpdk).
 
 drv-netif-dpdk is a [DPDK](http://dpdk.org) network interface for [rump
-kernels](http://rumpkernel.org).  The combined result is a TCP/IP stack
+kernels](https://github.com/rumpkernel).  The combined result is a TCP/IP stack
 doing packet I/O via DPDK.
 
 in diagram form:
@@ -39,8 +39,8 @@ debug and fix any resulting problems yourself.
 
 For more information on how to use the resulting userspace TCP/IP stack,
 see e.g. the [buildrump.sh repo](https://github.com/rumpkernel/buildrump.sh)
-or http://rumpkernel.org/.  To portably configure the TCP/IP stack,
-using [rumpctrl](http://repo.rumpkernel.org/rumpctrl) is recommended.
+or https://github.com/rumpkernel/.  To portably configure the TCP/IP stack,
+using [rumpctrl](https://github.com/rumpkernel rumpctrl) is recommended.
 There are some very simple examples in the `examples` directory.
 
 __NOTE__: To successfully use the TCP/IP stack, you must have the host correctly
