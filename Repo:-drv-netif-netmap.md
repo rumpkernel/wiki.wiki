@@ -1,7 +1,7 @@
 This page describes [drv-netif-netmap](https://github.com/rumpkernel/drv-netif-netmap).
 
 drv-netif-netmap is a [netmap](http://info.iet.unipi.it/~luigi/netmap/)
-network interface for [rump kernels](https://github.com/rumpkernel).  The combined
+network interface for [rump kernels](https://rumpkernel.github.io).  The combined
 result is a TCP/IP stack doing packet I/O via netmap.
 
 Build instructions
