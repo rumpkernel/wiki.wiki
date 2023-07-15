@@ -1,6 +1,6 @@
 This page contains Frequently Asked Questions for rump kernels and the
 Rumprun unikernel.  Propose new questions [on the mailing list or
-to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
+to @rumpkernel](https://github.com/rumpkernel/wiki/wiki/Info:-Community).
 
 	_Q_
 What is a rump kernel?
@@ -56,12 +56,12 @@ Is a rump kernel the same as an anykernel or unikernel/exokernel/$otherkernel?
 No.  The terms are distinct for the simple reason that they refer to
 different concepts.  If you want to know more about the concepts
 revolving around rump kernels, see e.g.
-[here](http://wiki.rumpkernel.org/Repo#the-big-picture).
+[here](https://github.com/rumpkernel/wiki/wiki/Repo#the-big-picture).
 
 	_Q_
 Where can I get a full and correct technical description of the concepts?
 	_A_
-See http://book.rumpkernel.org/.  Notably, like books in general, it
+See http://www.fixup.fi/misc/rumpkernel-book/. Notably, like books in general, it
 describes a snapshot of the world at the time of writing.  The fundamental
 concepts have not gone out of date, but the use cases and motivations
 have widened.
@@ -150,7 +150,7 @@ really well.
 	_Q_
 Can you compare and contrast rump kernels with other generally related technologies?
 	_A_
-Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/Info:-Comparison-of-rump-kernels-with-similar-technologies).
+Sure, we have a [separate wiki page for comparisons](https://github.com/rumpkernel/wiki/wiki/Info:-Comparison-of-rump-kernels-with-similar-technologies).
 
 	_Q_
 What is RUMP?
@@ -195,7 +195,7 @@ Forking a rump kernel itself would be a conundrum even in theory: consider
 e.g. the case where post-fork there now is two entities servicing the
 same IP address.  If the discussion got too complicated too fast, and
 you want to know more, check out the gory details from
-http://book.rumpkernel.org/.
+http://www.fixup.fi/misc/rumpkernel-book/.
 
 	_Q_
 What sort of licenses are rump kernels and the Rumprun unikernel
@@ -229,13 +229,12 @@ Can I/we support the project financially?
 	_A_
 Yes.  However.  At the time of writing this, the project is not a legal
 entity.  You can indirectly support the project by hiring a consultant
-e.g. to work on a feature you crave.  If you desperately want to make a
-"no strings attached" donation, contact donations@rumpkernel.org.
+e.g. to work on a feature you crave.
 
 	_Q_
 How do I/we contribute code back to the project?
 	_A_
-See the [contribution guidelines](http://rumpkernel.org/contrib.html).
+See the [contribution guidelines](https://rumpkernel.github.io/contrib.html).
 
 	_Q_
 Can you suggest some projects?
@@ -247,7 +246,7 @@ the project.
 
 If you want to develop such an itch, probably the easiest
 way is to add your favorite software to the [Rumprun packages
-collection](http://repo.rumpkernel.org/rumprun-packages).  By doing so
+collection](https://github.com/rumpkernel/rumprun-packages).  By doing so
 and deploying your software, you will no doubt notice room for small
 improvements here and there.  Before long, you will be swimming in
 projects.

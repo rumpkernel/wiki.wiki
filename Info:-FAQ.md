@@ -1,12 +1,12 @@
 <!--
 	NOTE: AUTOMATICALLY GENERATED, DO NOT EDIT!
 	CHANGES WILL BE LOST!
-	Edit "FAQ.in" and run "makefaq.sh"
+	Edit "FAQ.in" and run "./makefaq.sh"
 -->
 
 This page contains Frequently Asked Questions for rump kernels and the
 Rumprun unikernel.  Propose new questions [on the mailing list or
-to @rumpkernel](http://wiki.rumpkernel.org/Info:-Community).
+to @rumpkernel](https://github.com/rumpkernel/wiki/wiki/Info:-Community).
 
 
 # Questions (with links to answers)
@@ -94,13 +94,13 @@ applied changes which all work towards a goal.
 No.  The terms are distinct for the simple reason that they refer to
 different concepts.  If you want to know more about the concepts
 revolving around rump kernels, see e.g.
-[here](http://wiki.rumpkernel.org/Repo#the-big-picture).
+[here](https://github.com/rumpkernel/wiki/wiki/Repo#the-big-picture).
 
 
 <a name=user-content-Where_can_I_get_a_full_and_correct_technical_description_of_the_concepts></a>
 ### Where can I get a full and correct technical description of the concepts?
 
-See http://book.rumpkernel.org/.  Notably, like books in general, it
+See http://www.fixup.fi/misc/rumpkernel-book/. Notably, like books in general, it
 describes a snapshot of the world at the time of writing.  The fundamental
 concepts have not gone out of date, but the use cases and motivations
 have widened.
@@ -194,7 +194,7 @@ really well.
 <a name=user-content-Can_you_compare_and_contrast_rump_kernels_with_other_generally_related_technologies></a>
 ### Can you compare and contrast rump kernels with other generally related technologies?
 
-Sure, we have a [separate wiki page for comparisons](http://wiki.rumpkernel.org/Info:-Comparison-of-rump-kernels-with-similar-technologies).
+Sure, we have a [separate wiki page for comparisons](https://github.com/rumpkernel/wiki/wiki/Info:-Comparison-of-rump-kernels-with-similar-technologies).
 
 
 <a name=user-content-What_is_RUMP></a>
@@ -243,7 +243,7 @@ Forking a rump kernel itself would be a conundrum even in theory: consider
 e.g. the case where post-fork there now is two entities servicing the
 same IP address.  If the discussion got too complicated too fast, and
 you want to know more, check out the gory details from
-http://book.rumpkernel.org/.
+http://www.fixup.fi/misc/rumpkernel-book/.
 
 
 <a name=user-content-What_sort_of_licenses_are_rump_kernels_and_the_Rumprun_unikernel_available_under></a>
@@ -279,14 +279,13 @@ they are positive ones, which we hope they are.
 
 Yes.  However.  At the time of writing this, the project is not a legal
 entity.  You can indirectly support the project by hiring a consultant
-e.g. to work on a feature you crave.  If you desperately want to make a
-"no strings attached" donation, contact donations@rumpkernel.org.
+e.g. to work on a feature you crave.
 
 
 <a name=user-content-How_do_I_we_contribute_code_back_to_the_project></a>
 ### How do I/we contribute code back to the project?
 
-See the [contribution guidelines](http://rumpkernel.org/contrib.html).
+See the [contribution guidelines](https://rumpkernel.github.io/contrib.html).
 
 
 <a name=user-content-Can_you_suggest_some_projects></a>
@@ -299,7 +298,7 @@ the project.
 
 If you want to develop such an itch, probably the easiest
 way is to add your favorite software to the [Rumprun packages
-collection](http://repo.rumpkernel.org/rumprun-packages).  By doing so
+collection](https://github.com/rumpkernel/rumprun-packages).  By doing so
 and deploying your software, you will no doubt notice room for small
 improvements here and there.  Before long, you will be swimming in
 projects.
