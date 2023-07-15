@@ -2,7 +2,10 @@
 
 INPUT=FAQ.in
 
-awk '
+# awk needs to be gawk compatible
+: ${AWK:=gawk}
+
+${AWK} '
 BEGIN {
 	QUESTION=1
 	ANSWER=2
