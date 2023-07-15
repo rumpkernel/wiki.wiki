@@ -1,1 +1,1 @@
-TODO: add guidelines from the old rumpkernel dot org /contrib.html page.
+See the [project contribution guidelines](https://rumpkernel.github.io/contrib.html).
