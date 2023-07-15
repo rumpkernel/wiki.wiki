@@ -28,7 +28,7 @@ Articles and publications
   +  describes device drivers and USB
 - __Ultralight Kernel Virtualization with Runnable Userspace Meta Programs__ [[paper](http://www.cs.hut.fi/~pooka/pubs/rumpkernel-2009.pdf), UNPUBLISHED] <a name=user-content-paper-2009></a>
   + _Antti Kantee_
-  + October 2009 manuscript, submitted to EuroSys'10 (rejected).  Earlier double-blind revision submitted to SOSP'09 (rejected).  Partially rewritten version submitted to OSDI'10 (rejected).  Parts were used in http://book.rumpkernel.org/
+  + October 2009 manuscript, submitted to EuroSys'10 (rejected).  Earlier double-blind revision submitted to SOSP'09 (rejected).  Partially rewritten version submitted to OSDI'10 (rejected).  Parts were used in http://www.fixup.fi/misc/rumpkernel-book/
   + Most of the core ideas of rump kernels had been figured out.  Terminology was still wavering.  Also, it was not completely clear at this point what are the good choices for making existing applications use rump kernels.
 - __Fs-utils: File Systems Access Tools for Userland__ [[paper](http://www.ukuug.org/events/eurobsdcon2009/papers/ebc09_fs-utils.pdf)]
   + _Arnaud Ysmal, Antti Kantee_
